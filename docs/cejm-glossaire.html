@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossaire CEJM | Valentin Georges</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../theme.js"></script>
+    <style>
+        .glossaire-nav-chapitres {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1.75rem;
+        }
+        .glossaire-nav-chapitres a {
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.45rem 0.85rem;
+            border-radius: 8px;
+            background: var(--bg-card);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+        .glossaire-nav-chapitres a:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+        }
+        .theme-bandeau {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 12px;
+            padding: 1.15rem 1.4rem;
+            margin: 2.5rem 0 1.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+        .theme-bandeau:first-of-type {
+            margin-top: 0;
+        }
+        .theme-bandeau h2 {
+            margin: 0 !important;
+            padding: 0 !important;
+            border: none !important;
+            font-size: 1.4rem;
+            color: var(--accent-primary);
+        }
+        .chapitre-bloc {
+            margin-bottom: 1.5rem;
+        }
+        .chapitre-titre {
+            font-size: 1.15rem;
+            color: var(--text-primary);
+            margin: 1.5rem 0 0.85rem;
+            padding-bottom: 0.35rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .terme-item {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 0.95rem 1.2rem;
+            margin-bottom: 0.75rem;
+            box-shadow: var(--shadow-sm);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .terme-item:hover {
+            border-color: var(--accent-primary);
+            box-shadow: var(--shadow-md);
+        }
+        .terme-mot {
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--accent-primary);
+            margin-bottom: 0.3rem;
+            display: block;
+        }
+        .terme-def {
+            color: var(--text-secondary);
+            font-size: 0.94rem;
+            margin: 0;
+        }
+        .compteur-resultats {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav class="nav-barre">
+            <a href="../index.html" class="btn btn-secondary">← Retour au Portfolio</a>
+        </nav>
+
+        <header>
+            <h1>Glossaire CEJM</h1>
+            <p>Culture Économique, Juridique et Managériale • Définitions clés par thème et chapitre</p>
+            <span class="badge-header">BTS SIO SISR • Campus Mewo</span>
+        </header>
+
+        <!-- BARRE DE RECHERCHE INSTANTANÉE -->
+        <input type="text" id="glossaireSearch" class="barre-recherche" placeholder="Rechercher un terme ou une définition (ex: contrat, PIB, dol, RSE, asymétrie)...">
+        <p id="compteurResultats" class="compteur-resultats"></p>
+
+        <!-- ACCÈS RAPIDE AUX CHAPITRES -->
+        <div class="glossaire-nav-chapitres">
+            <a href="#theme1">Thème 1</a>
+            <a href="#chapitre1">Chapitre 1</a>
+            <a href="#chapitre2">Chapitre 2</a>
+            <a href="#chapitre3">Chapitre 3</a>
+            <a href="#chapitre4">Chapitre 4</a>
+            <a href="#theme2">Thème 2</a>
+            <a href="#chapitre5">Chapitre 5</a>
+        </div>
+
+        <main class="fiche-cours" id="glossaireContenu">
+
+            <!-- =========================================================
+                 THÈME 1
+                 ========================================================= -->
+            <div class="theme-bandeau" id="theme1">
+                <h2>Thème 1 — L'intégration de l'entreprise dans son environnement</h2>
+            </div>
+
+            <!-- CHAPITRE 1 -->
+            <section class="chapitre-bloc" id="chapitre1">
+                <h3 class="chapitre-titre">Chapitre 1 — Les agents économiques et le circuit économique</h3>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Agent économique</span>
+                    <p class="terme-def">Personne physique ou morale qui prend des décisions d'ordre économique (produire, consommer, épargner, investir) et participe à l'activité économique d'un pays.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Consommation</span>
+                    <p class="terme-def">Action d'utiliser ou de détruire immédiatement ou progressivement des biens et des services afin de satisfaire un besoin.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Investissement</span>
+                    <p class="terme-def">Acquisition de biens de production durables (machines, logiciels, bâtiments) permettant d'accroître ou de renouveler le capital technique d'une entreprise.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Ménage</span>
+                    <p class="terme-def">Agent économique constitué d'un ou plusieurs individus vivant sous le même toit, dont la fonction principale est la consommation de biens et services (et l'épargne).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Entreprise (Société non financière)</span>
+                    <p class="terme-def">Agent économique qui combine des facteurs de production (travail et capital) pour produire des biens et services marchands dans le but de réaliser un profit.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Banque (Institution financière)</span>
+                    <p class="terme-def">Agent économique qui collecte l'épargne des agents à capacité de financement, accorde des crédits aux agents à besoin de financement et gère les moyens de paiement.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Administration publique</span>
+                    <p class="terme-def">Agent économique (État, collectivités territoriales, Sécurité sociale) qui produit des services non marchands destinés à la collectivité et effectue des opérations de redistribution des richesses.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Production marchande</span>
+                    <p class="terme-def">Production de biens et de services destinés à être vendus sur un marché à un prix économiquement significatif (couvrant au moins 50 % des coûts de production).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Production non marchande</span>
+                    <p class="terme-def">Production de services fournis gratuitement ou à un prix inférieur à 50 % de leur coût de production (ex. : école publique, police, justice), financée par les prélèvements obligatoires.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Échange</span>
+                    <p class="terme-def">Opération par laquelle un agent économique cède un bien, un service ou du travail à un autre agent en contrepartie d'un paiement (flux monétaire) ou d'un autre bien.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Circuit économique</span>
+                    <p class="terme-def">Représentation schématique simplifiée de l'activité économique mettant en évidence les relations d'interdépendance (flux réels et flux monétaires) entre les différents agents économiques.</p>
+                </div>
+            </section>
+
+            <!-- CHAPITRE 2 -->
+            <section class="chapitre-bloc" id="chapitre2">
+                <h3 class="chapitre-titre">Chapitre 2 — Le fonctionnement des marchés</h3>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Asymétries d'information</span>
+                    <p class="terme-def">Situation dans laquelle un acteur du marché dispose d'informations plus complètes ou de meilleure qualité que l'autre partie lors d'un échange (ex. : vendeur vs acheteur d'un véhicule d'occasion).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Atomicité</span>
+                    <p class="terme-def">Condition de la concurrence pure et parfaite selon laquelle il existe un très grand nombre d'acheteurs et de vendeurs de petite taille, de sorte qu'aucun ne peut influencer seul le prix du marché.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Barrières à l'entrée artificielles</span>
+                    <p class="terme-def">Obstacles créés volontairement par les entreprises déjà en place ou par la réglementation (brevets, licences, normes, guerres de prix, publicité massive) pour décourager l'arrivée de nouveaux concurrents.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Barrière à l'entrée et/ou à la sortie</span>
+                    <p class="terme-def">Obstacle économique, technique ou juridique qui complique l'arrivée d'une nouvelle entreprise sur un marché (barrière à l'entrée) ou son retrait sans pertes importantes (barrière à la sortie, comme des coûts irrécupérables).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Barrières à l'entrée naturelles</span>
+                    <p class="terme-def">Obstacles liés aux caractéristiques structurelles du secteur (investissements initiaux très lourds, économies d'échelle, accès à une ressource rare) qui limitent spontanément le nombre d'offreurs.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Concurrence</span>
+                    <p class="terme-def">Rivalité entre plusieurs entreprises proposant des biens ou services similaires ou substituables sur un même marché afin d'attirer et de fidéliser les clients.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Coopération</span>
+                    <p class="terme-def">Collaboration volontaire entre plusieurs entreprises (alliances stratégiques, partenariats R&amp;D, sous-traitance) pour partager des ressources, des compétences ou réduire des coûts tout en restant juridiquement indépendantes.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Demande</span>
+                    <p class="terme-def">Quantité d'un bien ou d'un service que les acheteurs sont prêts à acquérir pour un niveau de prix donné à un moment précis.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Entente illicite (Cartel)</span>
+                    <p class="terme-def">Accord secret et prohibé par la loi entre entreprises concurrentes visant à fausser le jeu de la concurrence (fixation commune des prix, répartition des marchés ou limitation de la production).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Externalités négatives</span>
+                    <p class="terme-def">Conséquences néfastes de l'activité d'un agent économique sur le bien-être d'autres agents sans qu'il y ait de compensation financière (ex. : pollution industrielle, nuisances sonores).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Externalités positives</span>
+                    <p class="terme-def">Effets bénéfiques procurés gratuitement à des tiers par l'activité d'un agent économique sans contrepartie monétaire (ex. : recherche et innovation, vaccination, apiculture pour un verger).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Information parfaite (Transparence du marché)</span>
+                    <p class="terme-def">Hypothèse selon laquelle tous les acteurs du marché ont un accès immédiat, gratuit et complet à toutes les informations concernant les prix, les quantités et la qualité des produits.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Marché</span>
+                    <p class="terme-def">Lieu réel ou virtuel de rencontre entre l'offre et la demande d'un bien, d'un service, d'un travail ou d'un capital, aboutissant à la fixation d'un prix et des quantités échangées.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Marché des biens et services</span>
+                    <p class="terme-def">Marché sur lequel s'échangent les produits matériels (biens) et immatériels (services) offerts par les entreprises face à la demande des ménages, des autres entreprises et des administrations.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Marché des capitaux</span>
+                    <p class="terme-def">Marché financier et monétaire où se rencontrent les agents ayant une capacité de financement (épargnants, investisseurs) et ceux ayant un besoin de financement (entreprises, États).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Marché du travail</span>
+                    <p class="terme-def">Marché sur lequel se confrontent l'offre de travail (les actifs proposant leur force de travail) et la demande de travail (les employeurs cherchant à recruter), déterminant le niveau d'emploi et les salaires.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Offre</span>
+                    <p class="terme-def">Quantité d'un bien ou d'un service que les producteurs sont disposés à vendre sur le marché pour un prix donné.</p>
+                </div>
+            </section>
+
+            <!-- CHAPITRE 3 -->
+            <section class="chapitre-bloc" id="chapitre3">
+                <h3 class="chapitre-titre">Chapitre 3 — Le contrat et la relation juridique</h3>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Avant-contrat</span>
+                    <p class="terme-def">Accord préparatoire conclu pendant la phase de négociation (comme un pacte de préférence ou une promesse de contrat) qui encadre juridiquement la formation du futur contrat définitif.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Capacité juridique</span>
+                    <p class="terme-def">Aptitude d'une personne physique ou morale à être titulaire de droits (capacité de jouissance) et à les exercer elle-même en concluant des actes juridiques valables (capacité d'exercice).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Clause</span>
+                    <p class="terme-def">Disposition particulière insérée dans un contrat qui précise un droit, une obligation ou une modalité d'exécution spécifique entre les parties.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Clause pénale</span>
+                    <p class="terme-def">Clause par laquelle les parties fixent à l'avance et forfaitairement le montant des dommages et intérêts dus en cas d'inexécution ou de retard dans l'exécution d'une obligation contractuelle.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Clause de réserve de propriété</span>
+                    <p class="terme-def">Clause permettant au vendeur de conserver la propriété du bien vendu jusqu'au paiement intégral du prix par l'acheteur, même si le bien a déjà été livré.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Consentement</span>
+                    <p class="terme-def">Manifestation de volonté par laquelle chaque partie accepte librement et en connaissance de cause de s'engager dans le contrat (rencontre de l'offre et de l'acceptation).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Contenu du contrat</span>
+                    <p class="terme-def">Ensemble des obligations et prestations prévues par le contrat ; pour être valide, il doit être licite (conforme à la loi et à l'ordre public) et certain (déterminé ou déterminable).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Contrat</span>
+                    <p class="terme-def">Accord de volontés entre deux ou plusieurs personnes destiné à créer, modifier, transmettre ou éteindre des obligations juridiques (article 1101 du Code civil).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Dol</span>
+                    <p class="terme-def">Manœuvre frauduleuse, mensonge ou dissimulation intentionnelle d'une information déterminante par une partie afin de tromper l'autre et de l'amener à conclure le contrat.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Effet obligatoire (Force obligatoire du contrat)</span>
+                    <p class="terme-def">Principe selon lequel les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits : les parties doivent exécuter leurs engagements de bonne foi et ne peuvent les modifier unilatéralement.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Erreur</span>
+                    <p class="terme-def">Fausse représentation de la réalité commise involontairement par un contractant sur les qualités essentielles de la prestation ou sur la personne du cocontractant.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Imprévision</span>
+                    <p class="terme-def">Changement de circonstances imprévisible lors de la conclusion du contrat qui rend son exécution excessivement onéreuse pour une partie, l'autorisant à demander une renégociation (art. 1195 du Code civil).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Incapacité juridique</span>
+                    <p class="terme-def">Situation d'une personne (mineur non émancipé ou majeur protégé sous tutelle/curatelle) qui est privée par la loi du droit de conclure seule certains contrats afin de la protéger.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Liberté contractuelle</span>
+                    <p class="terme-def">Principe juridique permettant à chacun de choisir de contracter ou non, de choisir son cocontractant et de déterminer librement le contenu et la forme du contrat, dans les limites de l'ordre public.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Nullité</span>
+                    <p class="terme-def">Sanction prononcée par le juge lorsqu'une condition de validité du contrat fait défaut lors de sa formation ; le contrat est alors anéanti rétroactivement (censé n'avoir jamais existé).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Obligation d'information</span>
+                    <p class="terme-def">Devoir légal imposant à la partie qui détient une information déterminante pour le consentement de l'autre de la lui communiquer loyalement avant la signature du contrat.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Pacte de préférence</span>
+                    <p class="terme-def">Avant-contrat par lequel une partie s'engage à proposer prioritairement à un bénéficiaire déterminé de traiter avec lui, au cas où elle déciderait de conclure un contrat donné.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Pourparlers</span>
+                    <p class="terme-def">Phase précontractuelle de négociation libre au cours de laquelle les futurs partenaires discutent des conditions d'un éventuel contrat, sous réserve d'agir de bonne foi.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Prix</span>
+                    <p class="terme-def">Somme d'argent représentant la contrepartie financière due par l'acheteur ou le client en échange d'un bien ou d'une prestation de service.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Promesse bilatérale (ou synallagmatique)</span>
+                    <p class="terme-def">Avant-contrat par lequel deux parties s'engagent réciproquement l'une envers l'autre à conclure un contrat définitif à des conditions déjà arrêtées (ex. : compromis de vente).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Représentation juridique</span>
+                    <p class="terme-def">Mécanisme par lequel une personne (le représentant) agit au nom et pour le compte d'une autre personne (le représenté), les effets du contrat se produisant directement dans le patrimoine du représenté.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Stipulation pour autrui</span>
+                    <p class="terme-def">Opération juridique dans laquelle une partie (le stipulant) obtient de son cocontractant (le promettant) qu'il exécute une prestation au profit d'une tierce personne (le bénéficiaire, ex. : assurance-vie).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Vices du consentement</span>
+                    <p class="terme-def">Défauts qui altèrent la liberté ou la lucidité du consentement lors de la formation du contrat — l'erreur, le dol et la violence — et permettent d'en demander la nullité.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Violence</span>
+                    <p class="terme-def">Contrainte physique, morale ou économique exercée sur une partie pour la forcer à conclure un contrat sous la crainte d'un mal considérable.</p>
+                </div>
+            </section>
+
+            <!-- CHAPITRE 4 -->
+            <section class="chapitre-bloc" id="chapitre4">
+                <h3 class="chapitre-titre">Chapitre 4 — Entrepreneuriat, management et performance</h3>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Étude de marché</span>
+                    <p class="terme-def">Collecte et analyse d'informations sur les clients potentiels, les concurrents et l'environnement d'un secteur afin de vérifier la viabilité commerciale d'un projet avant son lancement.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Levée de fonds</span>
+                    <p class="terme-def">Opération de financement consistant à faire entrer des investisseurs (business angels, fonds de capital-risque) au capital d'une entreprise en échange d'apports financiers pour accélérer sa croissance.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Financement participatif (Crowdfunding)</span>
+                    <p class="terme-def">Mode de financement faisant appel à un grand nombre de particuliers via des plateformes en ligne pour soutenir un projet sous forme de dons, de prêts ou d'investissement en capital.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Business plan (Plan d'affaires)</span>
+                    <p class="terme-def">Document écrit structuré présentant le projet de création ou de développement d'entreprise, sa stratégie commerciale et ses prévisions financières afin de convaincre des partenaires et financeurs.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Démarche entrepreneuriale</span>
+                    <p class="terme-def">Processus dynamique par lequel un porteur de projet identifie une opportunité d'affaires, prend des risques, mobilise des ressources et crée une activité nouvelle ou innovante.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Démarche managériale</span>
+                    <p class="terme-def">Ensemble des pratiques de pilotage, d'organisation, d'animation des équipes et de contrôle mises en œuvre pour assurer le fonctionnement pérenne de l'entreprise et atteindre ses objectifs.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Finalités (économique, sociale, sociétale)</span>
+                    <p class="terme-def">Raisons d'être fondamentales et durables de l'entreprise : créer de la richesse et assurer sa pérennité (finalité économique), veiller au bien-être des salariés (finalité sociale) et contribuer positivement à la société et à l'environnement (finalité sociétale).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Objectifs</span>
+                    <p class="terme-def">Résultats précis, chiffrés et datés que l'entreprise se fixe à court, moyen ou long terme pour concrétiser ses finalités.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">RSE (Responsabilité Sociétale des Entreprises)</span>
+                    <p class="terme-def">Intégration volontaire par les entreprises de préoccupations sociales, environnementales et éthiques dans leurs activités commerciales et leurs relations avec leurs parties prenantes.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Développement durable</span>
+                    <p class="terme-def">Mode de développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs, en conciliant trois piliers : économique, social et environnemental.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Parties prenantes (internes et externes, primaires et secondaires)</span>
+                    <p class="terme-def">Ensemble des acteurs qui influencent ou sont affectés par les décisions de l'entreprise : internes (salariés, dirigeants, actionnaires) ou externes (clients, fournisseurs, banques, État, ONG, riverains) ; primaires (lien contractuel direct) ou secondaires (influence indirecte).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Cartographie des parties prenantes</span>
+                    <p class="terme-def">Outil visuel permettant d'identifier, de classer et de hiérarchiser les parties prenantes selon leur degré de pouvoir et d'intérêt vis-à-vis des décisions de l'entreprise.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Performance globale</span>
+                    <p class="terme-def">Évaluation globale de la réussite d'une entreprise combinant sa performance économique et financière, sa performance sociale (climat social) et sa performance environnementale.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Indicateurs</span>
+                    <p class="terme-def">Données chiffrées ou qualitatives permettant de mesurer une situation, l'évolution d'une activité ou le degré d'atteinte d'un objectif.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Tableau de bord</span>
+                    <p class="terme-def">Outil de pilotage regroupant de manière synthétique les principaux indicateurs clés afin d'aider le manager à suivre l'activité en temps réel et à prendre des décisions correctives.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">KPI (Key Performance Indicator)</span>
+                    <p class="terme-def">Indicateur clé de performance choisi pour mesurer précisément l'efficacité d'une action ou d'un processus stratégique (ex. : taux de résolution au premier contact, chiffre d'affaires).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Efficience</span>
+                    <p class="terme-def">Capacité à atteindre un objectif en optimisant les moyens utilisés, c'est-à-dire en obtenant le meilleur résultat possible avec un minimum de ressources (temps, budget, énergie).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Efficacité</span>
+                    <p class="terme-def">Capacité à atteindre les objectifs fixés, mesurée par l'écart entre les résultats obtenus et les résultats attendus, indépendamment des moyens engagés.</p>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 THÈME 2
+                 ========================================================= -->
+            <div class="theme-bandeau" id="theme2">
+                <h2>Thème 2 — La régulation de l'activité économique</h2>
+            </div>
+
+            <!-- CHAPITRE 5 -->
+            <section class="chapitre-bloc" id="chapitre5">
+                <h3 class="chapitre-titre">Chapitre 5 — Le rôle de l'État et les politiques économiques</h3>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Défaillance de marché</span>
+                    <p class="terme-def">Situation dans laquelle le libre fonctionnement du marché ne permet pas d'aboutir à une allocation optimale des ressources (présence d'externalités, d'asymétries d'information, de monopoles ou de biens collectifs).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Allocation des ressources</span>
+                    <p class="terme-def">Manière dont les ressources économiques disponibles (capital, travail, matières premières) sont réparties entre les différents usages et secteurs d'activité par le marché ou par l'État.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Redistribution</span>
+                    <p class="terme-def">Mécanisme par lequel les pouvoirs publics prélèvent une partie des revenus (impôts et cotisations sociales) pour les reverser sous forme de prestations sociales ou de services publics afin de réduire les inégalités.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Revenu primaire</span>
+                    <p class="terme-def">Revenu perçu directement par un ménage en contrepartie de sa participation à l'activité économique : revenus du travail (salaires), revenus du capital (dividendes, loyers, intérêts) et revenus mixtes.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Revenu disponible des ménages</span>
+                    <p class="terme-def">Revenu qu'il reste effectivement aux ménages pour consommer ou épargner après déduction des prélèvements obligatoires (impôts directs, cotisations) et ajout des prestations sociales perçues.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Inégalités</span>
+                    <p class="terme-def">Différences d'accès entre les individus ou groupes sociaux aux ressources économiques (revenus, patrimoine) ou sociales (éducation, santé, logement).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Prélèvements obligatoires</span>
+                    <p class="terme-def">Ensemble des impôts, taxes et cotisations sociales perçus sans contrepartie directe par les administrations publiques auprès des ménages et des entreprises.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Prestations sociales</span>
+                    <p class="terme-def">Transferts financiers ou en nature versés aux ménages par les organismes de protection sociale pour couvrir certains risques sociaux (maladie, vieillesse, chômage, famille, pauvreté).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Déséquilibre économique</span>
+                    <p class="terme-def">Situation macroéconomique dans laquelle l'offre et la demande globales ne s'ajustent pas, se traduisant notamment par du chômage, de l'inflation, un déficit budgétaire ou un déficit extérieur.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Inflation</span>
+                    <p class="terme-def">Hausse générale, durable et auto-entretenue du niveau moyen des prix des biens et services, entraînant une baisse du pouvoir d'achat de la monnaie.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Chômage</span>
+                    <p class="terme-def">Situation d'une personne en âge de travailler qui est sans emploi, disponible pour travailler et à la recherche active d'un emploi (critères du BIT).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Régulation</span>
+                    <p class="terme-def">Ensemble des règles, lois, institutions et interventions mises en place par les pouvoirs publics pour encadrer le fonctionnement des marchés, corriger leurs défaillances et stabiliser l'économie.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Carré magique (de Nicholas Kaldor)</span>
+                    <p class="terme-def">Représentation graphique synthétisant les quatre grands objectifs simultanés de la politique économique conjoncturelle : forte croissance du PIB, plein-emploi, stabilité des prix (faible inflation) et équilibre de la balance commerciale.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Valeur ajoutée</span>
+                    <p class="terme-def">Richesse réelle créée par une entreprise au cours de son processus de production, égale à la différence entre la valeur de sa production (chiffre d'affaires) et la valeur des consommations intermédiaires utilisées.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">PIB (Produit Intérieur Brut)</span>
+                    <p class="terme-def">Indicateur économique mesurant la richesse totale créée sur un territoire national au cours d'une année par l'ensemble des agents économiques résidents (somme des valeurs ajoutées + impôts sur les produits - subventions).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Croissance économique</span>
+                    <p class="terme-def">Augmentation soutenue et durable de la production de biens et services d'un pays sur une longue période, mesurée généralement par le taux de variation annuel du PIB en volume.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">IDH (Indice de Développement Humain)</span>
+                    <p class="terme-def">Indicateur statistique composite créé par le PNUD (compris entre 0 et 1) mesurant le niveau de bien-être d'un pays à partir de trois dimensions : la santé (espérance de vie), l'éducation et le niveau de vie (RNB par habitant).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Développement</span>
+                    <p class="terme-def">Processus qualitatif de transformation des structures économiques, sociales, culturelles et institutionnelles d'un pays accompagnant la croissance et améliorant durablement les conditions de vie de la population.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Développement durable</span>
+                    <p class="terme-def">Développement permettant de satisfaire les besoins des générations actuelles sans compromettre ceux des générations futures, en articulant efficacité économique, équité sociale et préservation de l'environnement.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Politique économique</span>
+                    <p class="terme-def">Ensemble des décisions et interventions cohérentes des pouvoirs publics visant à orienter l'activité économique d'un pays pour atteindre des objectifs macroéconomiques et sociaux.</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Politique conjoncturelle</span>
+                    <p class="terme-def">Politique économique à court terme (politique budgétaire et politique monétaire) visant à réguler les fluctuations de l'activité (relancer la croissance ou freiner l'inflation).</p>
+                </div>
+
+                <div class="terme-item">
+                    <span class="terme-mot">Politique structurelle</span>
+                    <p class="terme-def">Politique économique à long terme visant à transformer durablement les structures et le fonctionnement de l'économie (politique industrielle, concurrence, innovation, éducation, transition écologique).</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Valentin Georges — Glossaire CEJM • BTS SIO SISR</p>
+        </footer>
+    </div>
+
+    <!-- SCRIPT DE FILTRAGE INSTANTANÉ -->
+    <script>
+        const searchInput = document.getElementById('glossaireSearch');
+        const compteur = document.getElementById('compteurResultats');
+        const termes = document.querySelectorAll('.terme-item');
+        const chapitres = document.querySelectorAll('.chapitre-bloc');
+
+        compteur.textContent = `${termes.length} définitions répertoriées`;
+
+        searchInput.addEventListener('keyup', function () {
+            const filtre = this.value.toLowerCase().trim();
+            let visibles = 0;
+
+            termes.forEach((item) => {
+                const texte = item.innerText.toLowerCase();
+                const match = texte.includes(filtre);
+                item.style.display = match ? 'block' : 'none';
+                if (match) visibles++;
+            });
+
+            // Masque automatiquement un chapitre si aucun de ses termes ne correspond à la recherche
+            chapitres.forEach((chap) => {
+                const itemsChap = chap.querySelectorAll('.terme-item');
+                const aUnVisible = Array.from(itemsChap).some((el) => el.style.display !== 'none');
+                chap.style.display = aUnVisible ? 'block' : 'none';
+            });
+
+            compteur.textContent = filtre
+                ? `${visibles} résultat${visibles > 1 ? 's' : ''} trouvé${visibles > 1 ? 's' : ''}`
+                : `${termes.length} définitions répertoriées`;
+        });
+    </script>
+
+</body>
+</html>
