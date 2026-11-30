@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ressources & Commandes Utiles | Valentin Georges</title>
+    <title>Ressources &amp; Commandes Utiles | Valentin Georges</title>
     <link rel="stylesheet" href="style.css">
-  <script src="theme.js"></script>
-
+    <script src="theme.js"></script>
 </head>
 <body>
 
@@ -17,9 +16,9 @@
         </nav>
 
         <header>
-            <h1>Ressources & Commandes</h1>
+            <h1>Ressources &amp; Commandes</h1>
             <p>Mémo rapide Windows, Réseau, Active Directory, Cisco et Linux</p>
-            <span class="badge-header">Boîte à outils • Helpdesk & SISR</span>
+            <span class="badge-header">Boîte à outils • Helpdesk &amp; SISR</span>
         </header>
 
         <!-- BARRE DE RECHERCHE INSTANTANÉE -->
@@ -39,7 +38,7 @@
             </div>
 
             <!-- CATÉGORIE 2 : RÉSEAU & DIAGNOSTIC WINDOWS -->
-            <h2 class="categorie-titre">Réseau & Diagnostic (CMD / PowerShell)</h2>
+            <h2 class="categorie-titre">Réseau &amp; Diagnostic Windows (CMD / PowerShell)</h2>
 
             <div class="commande-ligne">
                 <div class="commande-info">
@@ -47,37 +46,6 @@
                     <p class="commande-desc">Force l'actualisation immédiate des stratégies de groupe (GPO) utilisateur et ordinateur.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'gpupdate /force')">Copier</button>
-            </div>
-<div class="commande-ligne">
-                <div class="commande-info">
-                    <code>ip route</code>
-                    <p class="commande-desc">Affiche la table de routage et l'adresse de la passerelle par défaut sous Linux[cite: 33].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'ip route')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>cat /etc/resolv.conf</code>
-                    <p class="commande-desc">Affiche les serveurs DNS actuellement configurés sur une machine Linux[cite: 33].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'cat /etc/resolv.conf')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>ip neigh</code>
-                    <p class="commande-desc">Équivalent Linux de « arp -a » : affiche la table de voisinage (correspondances IP ↔ MAC locales)[cite: 55].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'ip neigh')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>ping -c 4 8.8.8.8</code>
-                    <p class="commande-desc">Envoie exactement 4 paquets ICMP sous Linux (évite le ping infini par défaut)[cite: 55].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'ping -c 4 8.8.8.8')">Copier</button>
             </div>
 
             <div class="commande-ligne">
@@ -87,14 +55,14 @@
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'net user Administrateur *')">Copier</button>
             </div>
+
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>tracert 192.168.20.14</code>
-                    <p class="commande-desc">Affiche le chemin routeur par routeur (sauts de couche 3) emprunté par un paquet sous Windows (les switches L2 sont transparents)[cite: 111, 114].</p>
+                    <p class="commande-desc">Affiche le chemin routeur par routeur (sauts de couche 3) emprunté par un paquet sous Windows (les switches L2 sont transparents).</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'tracert 192.168.20.14')">Copier</button>
             </div>
-
 
             <!-- CATÉGORIE 3 : LINUX (DEBIAN / UBUNTU) -->
             <h2 class="categorie-titre">Administration Linux (Debian / Ubuntu)</h2>
@@ -106,10 +74,43 @@
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'ip a')">Copier</button>
             </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>ip route</code>
+                    <p class="commande-desc">Affiche la table de routage et l'adresse de la passerelle par défaut sous Linux.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'ip route')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>cat /etc/resolv.conf</code>
+                    <p class="commande-desc">Affiche les serveurs DNS actuellement configurés sur une machine Linux.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'cat /etc/resolv.conf')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>ip neigh</code>
+                    <p class="commande-desc">Équivalent Linux de « arp -a » : affiche la table de voisinage (correspondances IP ↔ MAC locales).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'ip neigh')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>ping -c 4 8.8.8.8</code>
+                    <p class="commande-desc">Envoie exactement 4 paquets ICMP sous Linux (évite le ping infini par défaut).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'ping -c 4 8.8.8.8')">Copier</button>
+            </div>
+
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>grep -c "ERROR" fichier.log</code>
-                    <p class="commande-desc">Compte le nombre de lignes contenant le mot-clé ERROR dans un fichier de logs[cite: 72].</p>
+                    <p class="commande-desc">Compte le nombre de lignes contenant le mot-clé ERROR dans un fichier de logs.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'grep -c &quot;ERROR&quot; fichier.log')">Copier</button>
             </div>
@@ -117,7 +118,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>grep -iv "info" fichier.log</code>
-                    <p class="commande-desc">Affiche toutes les lignes ne contenant pas « info » (insensible à la casse, inverse le filtre)[cite: 73].</p>
+                    <p class="commande-desc">Affiche toutes les lignes ne contenant pas « info » (insensible à la casse, inverse le filtre).</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'grep -iv &quot;info&quot; fichier.log')">Copier</button>
             </div>
@@ -125,7 +126,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>grep -iE "connection lost" fichier.log</code>
-                    <p class="commande-desc">Recherche un motif avec expressions régulières étendues (-E) sans tenir compte des majuscules (-i)[cite: 72].</p>
+                    <p class="commande-desc">Recherche un motif avec expressions régulières étendues (-E) sans tenir compte des majuscules (-i).</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'grep -iE &quot;connection lost&quot; fichier.log')">Copier</button>
             </div>
@@ -133,7 +134,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>grep '^\[DEBUG\]' fichier.log | grep -w 'user'</code>
-                    <p class="commande-desc">Filtre les lignes commençant par [DEBUG] puis isole celles contenant le mot exact « user » via un tube (pipe)[cite: 75].</p>
+                    <p class="commande-desc">Filtre les lignes commençant par [DEBUG] puis isole celles contenant le mot exact « user » via un tube (pipe).</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'grep \'^\\[DEBUG\\]\' fichier.log | grep -w \'user\'')">Copier</button>
             </div>
@@ -141,13 +142,13 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>grep " 08:" fichier.log</code>
-                    <p class="commande-desc">Filtre les événements survenus sur une plage horaire précise (ici à 08h) dans un journal[cite: 75].</p>
+                    <p class="commande-desc">Filtre les événements survenus sur une plage horaire précise (ici à 08h) dans un journal.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'grep &quot; 08:&quot; fichier.log')">Copier</button>
             </div>
 
-            <!-- CATÉGORIE 4 : ADMINISTRATION SWITCH & VLAN (CISCO IOS) -->
-            <h2 class="categorie-titre">Administration Switch & VLAN (Cisco IOS)</h2>
+            <!-- CATÉGORIE 4 : ADMINISTRATION SWITCH, VLAN & ROUTAGE (CISCO IOS) -->
+            <h2 class="categorie-titre">Administration Switch, VLAN &amp; Routage (Cisco IOS)</h2>
 
             <div class="commande-ligne">
                 <div class="commande-info">
@@ -179,6 +180,14 @@
                     <p class="commande-desc">Consulte la table des adresses MAC apprises par le commutateur, classées par numéro de VLAN.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'show mac address-table')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>show ip interface brief</code>
+                    <p class="commande-desc">Affiche rapidement l'état (Status / Protocol) et l'adresse IP de toutes les interfaces physiques, sous-interfaces et SVI d'un équipement Cisco.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'show ip interface brief')">Copier</button>
             </div>
 
             <div class="commande-ligne">
@@ -215,6 +224,14 @@
 
             <div class="commande-ligne">
                 <div class="commande-info">
+                    <code>switchport trunk encapsulation dot1q</code>
+                    <p class="commande-desc">Définit le protocole d'étiquetage 802.1Q sur un commutateur de niveau 3 (ex. Catalyst 3560) avant d'activer le mode trunk.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'switchport trunk encapsulation dot1q')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
                     <code>switchport trunk native vlan 999</code>
                     <p class="commande-desc">Définit le VLAN natif (trafic non étiqueté) sur un VLAN vide dédié pour sécuriser le trunk.</p>
                 </div>
@@ -239,10 +256,26 @@
 
             <div class="commande-ligne">
                 <div class="commande-info">
+                    <code>interface GigabitEthernet0/0.10</code>
+                    <p class="commande-desc">Crée une sous-interface logique sur un routeur Cisco pour le routage inter-VLAN (Router-on-a-stick).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'interface GigabitEthernet0/0.10')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
                     <code>encapsulation dot1Q 10</code>
                     <p class="commande-desc">Associe une sous-interface de routeur (ex: Gi0/0.10) aux trames étiquetées du VLAN 10.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'encapsulation dot1Q 10')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>interface vlan 10</code>
+                    <p class="commande-desc">Crée une interface virtuelle commutée (SVI) pour le management L2 ou le routage inter-VLAN sur un switch L3.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'interface vlan 10')">Copier</button>
             </div>
 
             <div class="commande-ligne">
@@ -279,18 +312,27 @@
 
             <div class="commande-ligne">
                 <div class="commande-info">
+                    <code>clear counters</code>
+                    <p class="commande-desc">Remet à zéro les compteurs de paquets et d'erreurs des interfaces Cisco avant un test de diagnostic.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'clear counters')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
                     <code>copy running-config startup-config</code>
                     <p class="commande-desc">Sauvegarde la configuration active (RAM) dans la mémoire non volatile (NVRAM) du switch ou routeur.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'copy running-config startup-config')">Copier</button>
             </div>
+
             <!-- CATÉGORIE 5 : GESTION DE VERSIONS (GIT & GITHUB) -->
-            <h2 class="categorie-titre">Gestion de Versions (Git & GitHub)</h2>
+            <h2 class="categorie-titre">Gestion de Versions (Git &amp; GitHub)</h2>
 
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git init</code>
-                    <p class="commande-desc">Initialise un nouveau dépôt Git local dans le dossier courant[cite: 78, 81].</p>
+                    <p class="commande-desc">Initialise un nouveau dépôt Git local dans le dossier courant.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git init')">Copier</button>
             </div>
@@ -298,7 +340,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git clone https://github.com/utilisateur/depot.git</code>
-                    <p class="commande-desc">Télécharge localement une copie complète d'un dépôt distant[cite: 78, 81].</p>
+                    <p class="commande-desc">Télécharge localement une copie complète d'un dépôt distant.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git clone https://github.com/utilisateur/depot.git')">Copier</button>
             </div>
@@ -306,7 +348,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git status</code>
-                    <p class="commande-desc">Vérifie l'état des fichiers (modifiés, non suivis ou prêts dans l'index avant commit)[cite: 79, 81].</p>
+                    <p class="commande-desc">Vérifie l'état des fichiers (modifiés, non suivis ou prêts dans l'index avant commit).</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git status')">Copier</button>
             </div>
@@ -314,7 +356,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git add .</code>
-                    <p class="commande-desc">Ajoute tous les fichiers modifiés ou créés dans l'index (zone de préparation du commit)[cite: 79, 81].</p>
+                    <p class="commande-desc">Ajoute tous les fichiers modifiés ou créés dans l'index (zone de préparation du commit).</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git add .')">Copier</button>
             </div>
@@ -322,7 +364,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git commit -m "Message explicatif"</code>
-                    <p class="commande-desc">Enregistre définitivement les fichiers indexés dans l'historique du dépôt local[cite: 79].</p>
+                    <p class="commande-desc">Enregistre définitivement les fichiers indexés dans l'historique du dépôt local.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git commit -m &quot;Message explicatif&quot;')">Copier</button>
             </div>
@@ -330,7 +372,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git diff --cached</code>
-                    <p class="commande-desc">Affiche les différences exactes entre les fichiers préparés dans l'index et le dernier commit[cite: 79].</p>
+                    <p class="commande-desc">Affiche les différences exactes entre les fichiers préparés dans l'index et le dernier commit.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git diff --cached')">Copier</button>
             </div>
@@ -338,7 +380,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git log --graph --pretty=short</code>
-                    <p class="commande-desc">Affiche l'historique condensé des commits avec l'arbre graphique des branches[cite: 80].</p>
+                    <p class="commande-desc">Affiche l'historique condensé des commits avec l'arbre graphique des branches.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git log --graph --pretty=short')">Copier</button>
             </div>
@@ -346,7 +388,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git reset fichier.txt</code>
-                    <p class="commande-desc">Retire un fichier de l'index (annule git add) sans supprimer les modifications dans le fichier[cite: 79, 80].</p>
+                    <p class="commande-desc">Retire un fichier de l'index (annule git add) sans supprimer les modifications dans le fichier.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git reset fichier.txt')">Copier</button>
             </div>
@@ -354,7 +396,7 @@
             <div class="commande-ligne">
                 <div class="commande-info">
                     <code>git checkout -- fichier.txt</code>
-                    <p class="commande-desc">Annule les modifications locales d'un fichier en le restaurant à son état du dernier commit[cite: 80].</p>
+                    <p class="commande-desc">Annule les modifications locales d'un fichier en le restaurant à son état du dernier commit.</p>
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git checkout -- fichier.txt')">Copier</button>
             </div>
@@ -374,50 +416,11 @@
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'git push')">Copier</button>
             </div>
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>show ip interface brief</code>
-                    <p class="commande-desc">Affiche rapidement l'état (Status / Protocol) et l'adresse IP de toutes les interfaces physiques, sous-interfaces et SVI d'un équipement Cisco[cite: 102, 108, 114].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'show ip interface brief')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>switchport trunk encapsulation dot1q</code>
-                    <p class="commande-desc">Définit le protocole d'étiquetage 802.1Q sur un commutateur de niveau 3 (ex. Catalyst 3560) avant d'activer le mode trunk[cite: 88, 105].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'switchport trunk encapsulation dot1q')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>interface GigabitEthernet0/0.10</code>
-                    <p class="commande-desc">Crée une sous-interface logique sur un routeur Cisco pour le routage inter-VLAN (Router-on-a-stick)[cite: 89, 107].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'interface GigabitEthernet0/0.10')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>interface vlan 10</code>
-                    <p class="commande-desc">Crée une interface virtuelle commutée (SVI) pour le management L2 ou le routage inter-VLAN sur un switch L3[cite: 95, 118].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'interface vlan 10')">Copier</button>
-            </div>
-
-            <div class="commande-ligne">
-                <div class="commande-info">
-                    <code>clear counters</code>
-                    <p class="commande-desc">Remet à zéro les compteurs de paquets et d'erreurs des interfaces Cisco avant un test de diagnostic[cite: 116].</p>
-                </div>
-                <button class="btn-copier" onclick="copyCmd(this, 'clear counters')">Copier</button>
-            </div>
 
         </main>
 
         <footer>
-            <p>© 2026 Valentin Georges — Ressources & Commandes SISR</p>
+            <p>© 2026 Valentin Georges — Ressources &amp; Commandes SISR</p>
         </footer>
     </div>
 
