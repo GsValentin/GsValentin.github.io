@@ -20,12 +20,28 @@
     .glossaire-filtres label {width:100%;}
     .glossaire-tableau th, .glossaire-tableau td {padding:.4rem;}
 }
+@page {size:A4; margin:14mm;}
+@media print {
+    html, body {background:#fff; color:#111; font-size:10pt;}
+    .nav-barre, .barre-recherche, .glossaire-filtres {display:none !important;}
+    .container {width:auto; max-width:none; margin:0; padding:0;}
+    header, footer {margin:0 0 1rem; padding:0; background:none; border:0; text-align:left;}
+    header h1, header p, footer p, .fiche-cours h2,
+    .fiche-cours a, .fiche-cours p, .glossaire-tableau tbody td {color:#111;}
+    .fiche-cours {margin:0; padding:0; border:0; box-shadow:none; background:none;}
+    .glossaire-tableau thead {display:table-header-group;}
+    .glossaire-tableau thead th {background:none; color:#111; border-bottom:1px solid #555;}
+    .glossaire-tableau tbody th, .glossaire-tableau tbody td {border-color:#ccc;}
+    .glossaire-tableau tr {break-inside:avoid;}
+    .fiche-cours h2, .fiche-cours > p {break-after:avoid;}
+}
 </style>
 </head>
 <body>
 <div class="container">
 <nav class="nav-barre" aria-label="Navigation">
     <a href="index.html" class="btn btn-secondary">← Portfolio</a>
+    <button type="button" class="btn btn-primary" id="imprimer-glossaire">Télécharger en PDF</button>
 </nav>
 <header>
     <h1>Glossaire CEJM — BTS SIO</h1>
@@ -242,10 +258,12 @@ function filtrer() {
   }
   compteur.textContent = total === 0 ? 'Aucune notion trouvée' : total + (total === 1 ? ' notion' : ' notions');
 }
+document.getElementById('imprimer-glossaire').addEventListener('click', () => window.print());
 recherche.addEventListener('input', filtrer);
 theme.addEventListener('change', filtrer);
 chapitre.addEventListener('change', filtrer);
 </script>
 </body>
 </html>
+
 
