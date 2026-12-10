@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEJM — Chapitre 2 : Les marchés | Valentin Georges</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../theme.js"></script>
+    <style>
+        .cejm-figure {margin:1rem 0;}
+        .cejm-figure figcaption {color:var(--text-secondary); font-weight:600;}
+        .fiche-cours .cejm-schema {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr)); gap:.65rem; margin:.75rem 0 0; padding:0; list-style:none;}
+        .fiche-cours .cejm-schema li {background:var(--bg-card); border:1px solid var(--border-color); border-radius:10px; padding:.75rem; margin:0;}
+        .cejm-schema strong,.cejm-schema span {display:block;}
+        .cejm-schema strong {color:var(--accent-primary);}
+        .cejm-etapes {counter-reset:cejm-etape;}
+        .cejm-etapes li {counter-increment:cejm-etape;}
+        .cejm-etapes strong::before {content:counter(cejm-etape) ". ";}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-barre" aria-label="Navigation">
+            <a href="../index.html#cejm" class="btn btn-secondary">← Retour aux cours</a>
+            <a href="../glossaire.html" class="btn btn-primary">📖 Glossaire CEJM</a>
+        </nav>
+        <header>
+            <h1>Chapitre 2 — Les marchés</h1>
+            <p>Culture Économique, Juridique et Managériale • Campus Mewo</p>
+            <span class="badge-header">BTS SIO SISR • Thème 1</span>
+        </header>
+        <main class="fiche-cours">
+            <p><strong>Comment le prix se forme-t-il et pourquoi un marché peut-il mal fonctionner ?</strong></p>
+            <h2>1. Les marchés et leurs acteurs</h2>
+            <p>Sur un marché, des offreurs et des demandeurs échangent des biens ou services, du travail ou des capitaux. Sur le marché du travail, les personnes proposent leur travail et les employeurs recherchent des salariés. Sur le marché des capitaux, une entreprise peut chercher des financements en émettant des titres.</p>
+            <h2>2. L’offre, la demande et le prix</h2>
+            <p>Toutes choses égales par ailleurs, une hausse du prix tend à accroître la quantité offerte et à réduire la quantité demandée. Dans le modèle, le prix d’équilibre met ces deux quantités au même niveau. Si les coûts de production augmentent, l’offre peut diminuer à chaque prix. Pour le même nombre d’acheteurs potentiels, le nouveau prix d’équilibre tend alors à augmenter.</p>
+            <figure class="encadre cejm-figure"><svg viewBox="0 0 430 245" role="img" aria-labelledby="graph-title graph-desc" width="100%" style="max-width:36rem;color:var(--text-primary)">
+<title id="graph-title">Graphique de l’offre et de la demande</title>
+<desc id="graph-desc">Le prix est en ordonnée et la quantité en abscisse. L’offre monte, la demande descend. Leur intersection marque l’équilibre.</desc>
+<path d="M66 28 V200 H388" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M66 110 H213 V200" fill="none" stroke="currentColor" stroke-dasharray="4 5"/>
+<path d="M105 168 L323 51" fill="none" stroke="var(--accent-primary)" stroke-width="4"/>
+<path d="M105 52 L323 169" fill="none" stroke="currentColor" stroke-width="3"/>
+<circle cx="213" cy="110" r="5" fill="currentColor"/>
+<g fill="currentColor" font-size="15" font-family="system-ui,sans-serif"><text x="15" y="34">Prix</text><text x="325" y="224">Quantité</text><text x="328" y="56">Offre</text><text x="328" y="174">Demande</text><text x="220" y="103">Équilibre</text></g>
+</svg><figcaption>À l’intersection, la quantité offerte est égale à la quantité demandée. Graphique de principe.</figcaption></figure>
+            <h2>3. Les conditions de la concurrence</h2>
+            <p>L’atomicité signifie qu’il existe assez d’acteurs pour qu’aucun ne fasse seul le prix. L’information parfaite permet aux acteurs de comparer en connaissance de cause. La libre entrée et sortie suppose peu d’obstacles. Un réseau coûteux à construire est une barrière naturelle. Des exclusivités qui rendent l’accès aux clients plus difficile peuvent constituer une barrière stratégique.</p>
+            <h2>4. Les dysfonctionnements</h2>
+            <p>Il y a asymétrie d’information si le vendeur d’un PC connaît mieux sa batterie que l’acheteur. Une externalité est un effet sur un tiers sans contrepartie correspondante. Le bruit d’un atelier est un exemple négatif. La pollinisation d’un verger voisin par des abeilles est un exemple positif. Des entreprises peuvent coopérer pour mutualiser une recherche, tandis qu’un accord secret sur leurs prix peut constituer une entente illicite.</p>
+            <h2>Cas pratique</h2>
+            <div class="encadre"><p>Deux revendeurs de PC reconditionnés voient leur coût d’achat augmenter. À prix inchangé, ils proposent moins de PC. Si la demande reste stable, la raréfaction de l’offre peut pousser le prix à la hausse.</p></div>
+            <h2>Vérifie ta compréhension</h2>
+            <p>Un vendeur est le seul à connaître la faible autonomie du PC vendu. Quelle notion s’applique ?</p>
+            <details><summary>Voir la réponse</summary><p>Une asymétrie d’information. L’acheteur dispose de moins d’informations que le vendeur sur une caractéristique qui influence son achat.</p></details>
+            <h2>Sources</h2>
+            <ul>
+                <li><a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-2-les-march%C3%A9s">Cours source — Laurent d’HOTMAN de VILLIERS, Laurent.Formations</a> · Adaptation pédagogique, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr">CC BY-NC-SA 4.0</a>.</li>
+            </ul>
+        </main>
+        <footer><p>© 2026 Valentin Georges — Fiches de cours BTS SIO SISR</p></footer>
+    </div>
+</body>
+</html>

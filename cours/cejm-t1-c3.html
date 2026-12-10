@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEJM — Chapitre 3 : Les contrats | Valentin Georges</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../theme.js"></script>
+    <style>
+        .cejm-figure {margin:1rem 0;}
+        .cejm-figure figcaption {color:var(--text-secondary); font-weight:600;}
+        .fiche-cours .cejm-schema {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr)); gap:.65rem; margin:.75rem 0 0; padding:0; list-style:none;}
+        .fiche-cours .cejm-schema li {background:var(--bg-card); border:1px solid var(--border-color); border-radius:10px; padding:.75rem; margin:0;}
+        .cejm-schema strong,.cejm-schema span {display:block;}
+        .cejm-schema strong {color:var(--accent-primary);}
+        .cejm-etapes {counter-reset:cejm-etape;}
+        .cejm-etapes li {counter-increment:cejm-etape;}
+        .cejm-etapes strong::before {content:counter(cejm-etape) ". ";}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-barre" aria-label="Navigation">
+            <a href="../index.html#cejm" class="btn btn-secondary">← Retour aux cours</a>
+            <a href="../glossaire.html" class="btn btn-primary">📖 Glossaire CEJM</a>
+        </nav>
+        <header>
+            <h1>Chapitre 3 — Les contrats</h1>
+            <p>Culture Économique, Juridique et Managériale • Campus Mewo</p>
+            <span class="badge-header">BTS SIO SISR • Thème 1</span>
+        </header>
+        <main class="fiche-cours">
+            <p><strong>Comment un contrat sécurise-t-il la relation entre une entreprise et ses partenaires ?</strong></p>
+            <h2>1. Avant de conclure</h2>
+            <p>Les pourparlers permettent de discuter du prix, des délais et des prestations. Ils se mènent de bonne foi. Un avant-contrat peut formaliser une étape intermédiaire. Un pacte de préférence donne la priorité à son bénéficiaire si l’auteur décide de conclure. Une promesse bilatérale prévoit des engagements réciproques.</p>
+            <figure class="encadre cejm-figure"><figcaption>De la négociation à l’exécution</figcaption><ol class="cejm-schema cejm-etapes"><li><strong>Pourparlers</strong><span>Discuter du prix et des délais</span></li><li><strong>Avant-contrat</strong><span>Formaliser une étape, si nécessaire</span></li><li><strong>Contrat</strong><span>S’accorder sur les engagements</span></li><li><strong>Exécution</strong><span>Réaliser ce qui est convenu</span></li></ol></figure>
+            <h2>2. Les conditions de validité</h2>
+            <p>En droit français, la validité suppose le consentement, la capacité de contracter et un contenu licite et certain. Le consentement peut être vicié par une erreur déterminante, par un dol (tromperie intentionnelle) ou par une violence (contrainte grave). Un vice du consentement peut entraîner l’annulation du contrat.</p>
+            <h2>3. Lire les clauses et exécuter le contrat</h2>
+            <p>Un contrat valablement conclu oblige les parties. Une clause de réserve de propriété permet au vendeur de conserver la propriété jusqu’au paiement complet. Une clause pénale fixe à l’avance une somme due en cas d’inexécution. Une stipulation pour autrui prévoit une prestation au bénéfice d’un tiers. La représentation permet d’engager une personne ou une société par l’intermédiaire d’un représentant habilité.</p>
+            <h2>4. Quand les circonstances changent</h2>
+            <p>L’imprévision concerne un changement imprévisible qui rend l’exécution excessivement onéreuse pour une partie qui n’avait pas accepté ce risque. Sous les conditions prévues par le Code civil, elle peut demander une renégociation et doit continuer à exécuter ses obligations pendant celle-ci.</p>
+            <h2>Cas pratique</h2>
+            <div class="encadre"><p>Une PME signe un contrat de maintenance qui prévoit l’intervention sous huit heures ouvrées, le prix mensuel et les prestations incluses. Elle peut comparer le service reçu avec ce que le contrat prévoit.</p></div>
+            <h2>Vérifie ta compréhension</h2>
+            <p>Un fournisseur falsifie un certificat pour faire signer un client. Quel vice du consentement peut être invoqué ?</p>
+            <details><summary>Voir la réponse</summary><p>Le dol, si la tromperie intentionnelle a déterminé le consentement du client.</p></details>
+            <h2>Sources</h2>
+            <ul>
+                <li><a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-3-les-contrats">Cours source — Laurent d’HOTMAN de VILLIERS, Laurent.Formations</a> · Adaptation pédagogique, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr">CC BY-NC-SA 4.0</a>.</li>
+                <li><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040911">Code civil, article 1128</a></li>
+            </ul>
+        </main>
+        <footer><p>© 2026 Valentin Georges — Fiches de cours BTS SIO SISR</p></footer>
+    </div>
+</body>
+</html>
