@@ -1,179 +1,99 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CEJM Thème 1 - Chapitre 1 : Les agents économiques | Valentin Georges</title>
-    <link rel="stylesheet" href="../style.css">
-    <script src="../theme.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapitre 1 — Les agents économiques en relation avec l&#39;entreprise | Valentin Georges</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../theme.js"></script>
+<style>
+.section-source { margin-block: .85rem; overflow-wrap: anywhere; }
+.section-source:empty { display: none; }
+.section-source h2 { margin-top: 1.1rem !important; }
+.aide-cejm { margin-block: 1.2rem; }
+.aide-cejm h3 { margin-top: 0; }
+.aide-cejm figure { margin: .75rem 0; }
+.aide-cejm table { width: 100%; }
+.aide-cejm .cejm-schema { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,10rem),1fr)); gap: .65rem; margin: .75rem 0; padding: 0; list-style: none; }
+.aide-cejm .cejm-schema li { background:var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px; padding: .7rem; }
+.aide-cejm .cejm-schema strong, .aide-cejm .cejm-schema span { display: block; }
+</style>
 </head>
 <body>
-
-    <div class="container">
-        <nav class="nav-barre">
-            <a href="../index.html" class="btn btn-secondary">← Retour au Portfolio</a>
-            <a href="cejm-glossaire.html" class="btn btn-primary">📖 Glossaire CEJM</a>
-        </nav>
-
-        <header>
-            <h1>Thème 1 — Chapitre 1 : Les agents économiques en relation avec l'entreprise</h1>
-            <p>Culture Économique, Juridique et Managériale • Campus Mewo</p>
-            <span class="badge-header">BTS SIO SISR • Fiche de révision</span>
-        </header>
-
-        <main class="fiche-cours">
-            <!-- SECTION 1 -->
-            <h2>1. Les 4 grands agents économiques</h2>
-            <p>Un <strong>agent économique</strong> est un individu ou un groupe d'individus constituant un centre de décision économique indépendant. Pour analyser l'économie nationale (comptabilité nationale), on regroupe ces millions d'acteurs en <strong>4 grandes catégories</strong> selon leur fonction économique principale (en y ajoutant le <em>Reste du monde</em> pour les échanges internationaux) :</p>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Agent économique</th>
-                        <th>Fonction principale</th>
-                        <th>Ressources principales</th>
-                        <th>Dépenses principales</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Ménages</strong><br><small>(Individu ou famille sous un même toit)</small></td>
-                        <td><strong>Consommer</strong> des biens et services (consommation finale) et épargner.</td>
-                        <td>Revenus primaires (salaires, revenus du patrimoine) et prestations sociales.</td>
-                        <td>Achats de biens/services (dont équipements numériques), impôts, épargne, achat de logement (investissement).</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Entreprises</strong><br><small>(Sociétés non financières)</small></td>
-                        <td><strong>Produire</strong> des biens et services <strong>marchands</strong> dans le but de réaliser un profit.</td>
-                        <td>Produit des ventes (chiffre d'affaires).</td>
-                        <td>Salaires, achats de consommations intermédiaires (électricité, licences SaaS), investissements (serveurs), impôts.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>État</strong><br><small>(Administrations publiques : État, collectivités, Sécurité sociale)</small></td>
-                        <td>Produire des services <strong>non marchands</strong> d'intérêt général et <strong>redistribuer</strong> les richesses.</td>
-                        <td>Prélèvements obligatoires (impôts, taxes, cotisations sociales).</td>
-                        <td>Financement des services publics (éducation, justice, défense), versement des prestations sociales et subventions.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Banques</strong><br><small>(Institutions financières)</small></td>
-                        <td><strong>Financer l'économie</strong> (collecter l'épargne et accorder des crédits) et gérer les moyens de paiement.</td>
-                        <td>Intérêts perçus sur les crédits accordés et commissions bancaires.</td>
-                        <td>Intérêts versés aux épargnants et frais de fonctionnement.</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <div class="encadre">
-                <strong>💡 Point clé examen BTS SIO SISR :</strong><br>
-                • <strong>Production marchande vs non marchande :</strong> Une production est dite <em>marchande</em> lorsqu'elle est vendue à un prix couvrant au moins <strong>50 % de son coût de production</strong> (ex. : abonnement cloud OVH, prestation d'infogérance). À l'inverse, un service public gratuit ou quasi-gratuit (ex. : portail ANSSI, université publique) relève du <em>non marchand</em>.<br>
-                • <strong>Consommation intermédiaire vs Investissement (FBCF) :</strong> En informatique, l'achat d'un serveur physique ou d'une baie de stockage est un <strong>investissement</strong> (bien durable utilisé sur plusieurs cycles de production — logique <em>CAPEX</em>). L'abonnement mensuel à un service cloud ou à l'électricité est une <strong>consommation intermédiaire</strong> détruite au fur et à mesure (logique <em>OPEX</em>).
-            </div>
-
-            <!-- SECTION 2 -->
-            <h2>2. Le circuit économique et les flux</h2>
-            <p>Les agents économiques ne sont pas autonomes : ils sont interdépendants et entretiennent des relations permanentes appelées <strong>flux</strong>, représentées dans le <strong>circuit économique</strong> :</p>
-            <ul>
-                <li><strong>Les flux réels (ou physiques) :</strong> mouvements de biens, de services ou de force de travail entre agents (ex. : heures de travail d'un administrateur système, fourniture d'un serveur dédié).</li>
-                <li><strong>Les flux monétaires (ou financiers) :</strong> contrepartie financière des flux réels (ex. : versement du salaire, paiement d'une facture d'hébergement, paiement d'un impôt).</li>
-            </ul>
-
-            <!-- SCHÉMAS DU CIRCUIT ÉCONOMIQUE -->
-            <div class="captures-grille">
-                <figure class="capture-figure">
+<div class="container">
+<nav class="nav-barre" aria-label="Navigation">
+<a href="../index.html#cejm" class="btn btn-secondary">← Retour aux cours</a>
+<a href="../glossaire.html" class="btn btn-primary">📖 Glossaire CEJM</a>
+</nav>
+<header><h1>Chapitre 1 — Les agents économiques en relation avec l&#39;entreprise</h1><p>Culture Économique, Juridique et Managériale • Campus Mewo</p></header>
+<main class="fiche-cours">
+<p>Cours de <a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-1-les-agents-%C3%A9conomiques-en-relation-avec-lentreprise">Laurent d’HOTMAN de VILLIERS — Laurent.Formations</a>, sous licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr">CC BY-NC-SA 4.0</a>. Mise en page adaptée, compléments indiqués dans les encadrés « Pour comprendre ».</p>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>Les mots du chapitre </p><p>Agent économique – consommation – investissement – ménage – entreprise – banque – administration publique – production marchande – production non marchande – échange – circuit économique </p></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div>Glossaire de CEJM</div></div></div></div></div></div></div></div></div></div></div></div><div><div><div><div><div><div><div><p>📝 Travail à faire </p><p>Créez-vous un glossaire des termes que vous rencontrez dans les différents documents et appropriez-vous les notions. Le CEJM, c&#39;est plus de 220 notions à maîtriser pour l&#39;épreuve. C&#39;est donc exigeant et un glossaire qui vous permet de vous remémorer rapidement les notions !</p><h3><div>⬅︎ Voici un exemple de glossaire offert 🥰</div></h3><p>⚠️ Votre glossaire doit être informatisé dans un format qui permettra sa consultation et sa transmission. Il donnera lieu à une note au cours de votre formation.</p></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><h2><div>1- Les agents économiques</div></h2></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<h3>La nécessité de regrouper les agents économiques</h3><p><a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-1-les-agents-%C3%A9conomiques-en-relation-avec-lentreprise">Extrait de Jacques Généreux et introduction — à consulter dans le cours du professeur</a></p>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>4 catégories d&#39;agents économiques<br>Source : d&#39;après E. Combe, Précis d’économie, Éd. PUF, 13e édition.</p></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>Agent économique</p></div></div></div></div></div></div></div><div><div><div><div><div><div><div><p>Développement</p></div></div></div></div></div></div></div></div></div>
+</section>
+<aside class="encadre aide-cejm"><h3>Pour comprendre</h3><p>Si un salarié fournit son travail à une entreprise et reçoit un salaire, le travail est le flux réel et le salaire le flux monétaire.</p></aside>
+<section class="section-source">
+<h3>Ménages</h3><p><a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-1-les-agents-%C3%A9conomiques-en-relation-avec-lentreprise">Extrait d’Emmanuel Combe sur les ménages — à consulter dans le cours du professeur</a></p>
+</section>
+<section class="section-source">
+<h3>Entreprises</h3><p><a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-1-les-agents-%C3%A9conomiques-en-relation-avec-lentreprise">Extrait d’Emmanuel Combe sur les entreprises — à consulter dans le cours du professeur</a></p>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>État</p></div></div></div></div></div></div></div><div><div><div><div><div><div><div><p>Il répond aux besoins d&#39;intérêt général de la population (ordre public, services publics-..). Il comprend l&#39;État, les collectivités locales (communes, groupement de communes, départements, régions) et la Sécurité sociale.</p><p>L&#39;État regroupe toutes les organisations dont l&#39;activité principale consiste à produire des services non marchands financés par des contributions obligatoires ou à redistribuer le revenu et la richesse. Elles comprennent les administrations centrales (État, Sécurité sociale) et les administrations locales (communes, départements, régions). [Pour] simplifier, [on emploie] souvent le terme &quot;État» au sens large d&#39;agent représentatif de l&#39;ensemble des administrations publiques.</p></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>Banques</p></div></div></div></div></div></div></div><div><div><div><div><div><div><div><p>IIs assurent le financement de l&#39;économie en accordant des crédits aux agents ayant des besoins de financement et ils en attendent des revenus.</p></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><h2><div>2- Le circuit économique</div></h2></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><div><div><p><a href="https://www.youtube.com/watch?v=06DnEsZJt9M">Ouvrir la ressource intégrée</a></p></div></div></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>📝  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdtRKhpebjbS5jEDfx3YOqgIpkzWVyLbnnsYYKgJGyjkX8BSw/viewform?usp=publish-editor">Quiz</a> ⏱️ 6 min.</p><p>Compléter le quiz sur le circuit économique</p></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<h3>Le circuit économique</h3><p><a href="https://sites.google.com/view/laurentformations-cejm/th%C3%A8me-1/chapitre-1-les-agents-%C3%A9conomiques-en-relation-avec-lentreprise">Schéma du circuit économique cité par le professeur — à consulter dans le cours du professeur</a></p>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>📝  Exercice ⏱️ 15 min.</p><p>OVHcloud, une entreprise française de la tech qui fournit des services de cloud computing : hébergement de sites, stockage de données et infrastructure informatique. Elle permet d’illustrer clairement les relations entre une entreprise et les autres agents économiques, ainsi que les flux réels et monétaires du circuit économique. </p><p>1.  Créez un tableau reprenant les 4 agents économiques et mettez en évidence les relations avec OVH Cloud et donnez un exemple de flux entre l&#39;agent et OVH (donner des exemples)<br>(Consignes : Le document est à faire en Word et à renvoyer dans Teams)</p></div></div></div></div></div></div></div></div></div>
+</section>
+<aside class="encadre aide-cejm"><h3>Pour comprendre</h3><p>Chez un hébergeur, le client reçoit une prestation et verse le prix de l’abonnement. Les deux flux vont dans des sens opposés.</p><figure class="capture-figure">
                     <img src="../docs/cejm-t1-c1-circuit-global.png" alt="Schéma du circuit économique global entre agents économiques">
                     <figcaption class="capture-legende">Circuit économique global : flux réels (en bleu) et flux monétaires (en gris) entre les agents et le Reste du monde.</figcaption>
                 </figure>
-
-                <figure class="capture-figure">
+<figure class="capture-figure">
                     <img src="../docs/cejm-t1-c1-circuit-entreprise.png" alt="Schéma des flux centrés autour de l'entreprise">
                     <figcaption class="capture-legende">Zoom sur l'entreprise : flux avec l'État, les organismes sociaux, les fournisseurs (autres entreprises) et les ménages.</figcaption>
-                </figure>
-            </div>
-
-            <h3>Étude de cas appliquée SISR : L'écosystème d'OVHcloud</h3>
-            <p><strong>OVHcloud</strong> est une entreprise française (agent <em>Entreprise</em>) spécialisée dans le cloud computing, l'hébergement web et les infrastructures informatiques. Voici ses interactions avec les 4 agents économiques :</p>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Agent en relation avec OVHcloud</th>
-                        <th>Nature de la relation</th>
-                        <th>Exemple de flux réel (→)</th>
-                        <th>Exemple de flux monétaire (←)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Ménages</strong></td>
-                        <td>Salariés d'OVHcloud et clients particuliers (nom de domaine, hébergement perso).</td>
-                        <td>Les ingénieurs et techniciens fournissent leur <strong>force de travail</strong> à OVHcloud.</td>
-                        <td>OVHcloud verse des <strong>salaires</strong> aux employés ; les particuliers paient leurs abonnements.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Entreprises</strong></td>
-                        <td>Clients professionnels (B2B) et fournisseurs matériels/énergie.</td>
-                        <td>Fourniture de <strong>serveurs Intel/AMD</strong> par les fournisseurs ; vente d'<strong>infrastructures cloud</strong> aux clients.</td>
-                        <td>OVHcloud paie ses fournisseurs ; les entreprises clientes règlent leurs <strong>factures cloud</strong>.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>État (Administrations publiques)</strong></td>
-                        <td>Cadre légal, infrastructures publiques, collectivités clientes (cloud souverain SecNumCloud).</td>
-                        <td>Mise à disposition des <strong>infrastructures publiques</strong> (réseaux, justice) ; hébergement de données publiques.</td>
-                        <td>OVHcloud paie des <strong>impôts et cotisations sociales</strong> ; l'État verse parfois des subventions R&amp;D.</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Banques</strong></td>
-                        <td>Financement de la croissance (construction de nouveaux datacenters) et gestion de trésorerie.</td>
-                        <td>Mise à disposition de <strong>services financiers</strong> et gestion des flux de paiement.</td>
-                        <td>La banque accorde un <strong>emprunt</strong> ; OVHcloud rembourse le capital et verse des <strong>intérêts</strong>.</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <!-- SECTION 3 -->
-            <h2>3. L'environnement de l'entreprise (Micro et Macro)</h2>
-            <p>Pour piloter son activité et anticiper les menaces ou opportunités, l'entreprise analyse son environnement à deux niveaux :</p>
-            <ul>
-                <li><strong>Le micro-environnement (environnement proche) :</strong> acteurs en contact direct avec l'entreprise sur lesquels elle peut agir ou négocier (clients, fournisseurs hardware/logiciels, concurrents, banques, partenaires, syndicats).</li>
-                <li><strong>Le macro-environnement (environnement global — analyse PESTEL) :</strong> facteurs globaux qui s'imposent à l'entreprise sans qu'elle puisse les modifier seule :
-                    <ul>
-                        <li><strong>P</strong>olitique : stabilité gouvernementale, souveraineté numérique européenne.</li>
-                        <li><strong>É</strong>conomique : inflation, coût de l'électricité (critique pour les datacenters), taux d'intérêt.</li>
-                        <li><strong>S</strong>ocioculturel : essor du télétravail, sensibilisation à la vie privée.</li>
-                        <li><strong>T</strong>echnologique : intelligence artificielle, cybersécurité, fibre optique, cloud hybride.</li>
-                        <li><strong>É</strong>cologique : sobriété numérique, PUE des datacenters, recyclage DEEE.</li>
-                        <li><strong>L</strong>égal : RGPD, directive NIS 2, droit des contrats, Code du travail.</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <!-- SECTION 4 -->
-            <h2>4. Le financement de l'entreprise</h2>
-            <p>Pour créer son activité, renouveler son parc informatique ou innover, l'entreprise a des <strong>besoins de financement</strong> (investissements durables et cycle d'exploitation). Elle dispose de deux grandes voies :</p>
-            <ul>
-                <li><strong>Le financement interne (Autofinancement) :</strong> l'entreprise utilise ses propres ressources dégagées par son activité (bénéfices mis en réserve, capacité d'autofinancement). <em>Avantage :</em> préserve l'indépendance financière et évite les intérêts. <em>Limite :</em> montants souvent insuffisants pour des projets lourds.</li>
-                <li><strong>Le financement externe :</strong>
-                    <ul>
-                        <li><strong>Financement externe indirect (intermédié) :</strong> recours à l'<strong>emprunt bancaire</strong> auprès d'une banque (remboursement du capital + intérêts).</li>
-                        <li><strong>Financement externe direct (marchés financiers) :</strong> émission d'<strong>actions</strong> (augmentation de capital : les nouveaux actionnaires deviennent copropriétaires et perçoivent des dividendes) ou d'<strong>obligations</strong> (titres de créance remboursables avec intérêts).</li>
-                        <li><strong>Modes complémentaires :</strong> crédit-bail (leasing très fréquent pour les flottes de PC et serveurs), subventions publiques, ou financement participatif (crowdfunding).</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <div class="encadre">
-                <strong>🎯 Méthode pour l'épreuve de CEJM (Analyse de situation) :</strong><br>
-                Si un sujet te demande d'analyser les relations d'une ESN (Entreprise de Services du Numérique) ou d'un éditeur logiciel avec son environnement :<br>
-                1. Identifie précisément l'<strong>agent économique</strong> concerné (Ménage, Entreprise, État ou Banque).<br>
-                2. Qualifie le <strong>flux réel</strong> (prestation IT, licence, travail) et le <strong>flux monétaire</strong> associé (redevance, salaire, impôt).<br>
-                3. Relie toujours la décision de l'entreprise à une contrainte ou opportunité de son <strong>environnement</strong> (ex. : hausse du coût de l'énergie → investissement dans la virtualisation pour réduire le nombre de serveurs physiques).
-            </div>
-        </main>
-
-        <footer>
-            <p>© 2026 Valentin Georges — Fiches de cours BTS SIO SISR</p>
-        </footer>
-    </div>
-
+                </figure></aside>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><h2><div>3  - L&#39;environnement de l&#39;entreprise </div></h2></div></div></div></div></div></div></div></div></div>
+</section>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><h2><div>4  - Le financement de l&#39;entreprise</div></h2></div></div></div></div></div></div></div></div></div>
+</section>
+<aside class="encadre aide-cejm"><h3>Pour comprendre</h3><p>Un apport fait entrer de l’argent au capital. Un prêt apporte aussi de l’argent mais crée une dette à rembourser.</p></aside>
+<section class="section-source">
+<div><div><div><div><div><div><div><div><div><p>📝  Je teste mes apprentissages</p><p>Je teste mes connaissances et ma compréhension du chapitre avec les <a href="https://notebook.google.com/notebook/28aba7e9-7ef4-41d3-a80a-f96a5aa13ec3/artifact/32150c5c-1a26-4ea6-bd0d-ce87ab771db4?utm_source=nlm_web_share&amp;utm_medium=google_oo&amp;utm_campaign=art_share_1&amp;utm_content=&amp;utm_smc=nlm_web_share_google_oo_art_share_1_">flashcard </a></p><br></div></div></div></div></div></div></div></div></div>
+</section>
+</main>
+<footer><p>CEJM • BTS SIO SISR</p></footer>
+</div>
 </body>
 </html>
