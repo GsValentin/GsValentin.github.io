@@ -385,6 +385,24 @@ details.card[open] > summary .card-toggle-icon {
     color: var(--accent-primary);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    details.card[open] > summary .card-toggle-icon .fi-sr-angle-down {
+        display: inline-block;
+        animation: card-chevron-in 180ms ease-out;
+    }
+}
+
+@keyframes card-chevron-in {
+    from {
+        opacity: 0;
+        transform: rotate(-15deg);
+    }
+    to {
+        opacity: 1;
+        transform: rotate(0);
+    }
+}
+
 .card h2 {
     font-size: 1.28rem;
     color: var(--text-primary);
