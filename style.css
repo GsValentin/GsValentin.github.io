@@ -371,35 +371,35 @@ details.card summary::-webkit-details-marker {
     right: 0.2rem;
     top: 50%;
     transform: translateY(-50%);
+    display: grid;
+    place-items: center;
     font-size: 1.05rem;
     line-height: 1;
     color: var(--text-muted);
 }
 
-details.card:not([open]) > summary .fi-sr-angle-down,
-details.card[open] > summary .fi-br-plus {
-    display: none;
+.card-toggle-icon > .fi {
+    grid-area: 1 / 1;
 }
 
-details.card[open] > summary .card-toggle-icon {
+.card-toggle-icon > .fi-sr-angle-down {
     color: var(--accent-primary);
+    opacity: 0;
+    transform: rotate(-15deg);
+}
+
+details.card[open] > summary .card-toggle-icon > .fi-br-plus {
+    opacity: 0;
+}
+
+details.card[open] > summary .card-toggle-icon > .fi-sr-angle-down {
+    opacity: 1;
+    transform: rotate(0);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    details.card[open] > summary .card-toggle-icon .fi-sr-angle-down {
-        display: inline-block;
-        animation: card-chevron-in 600ms ease-out;
-    }
-}
-
-@keyframes card-chevron-in {
-    from {
-        opacity: 0;
-        transform: rotate(-15deg);
-    }
-    to {
-        opacity: 1;
-        transform: rotate(0);
+    .card-toggle-icon > .fi {
+        transition: opacity 600ms ease-out, transform 600ms ease-out;
     }
 }
 
