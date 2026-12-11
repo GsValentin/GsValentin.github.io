@@ -388,7 +388,7 @@ details.card[open] > summary .card-toggle-icon {
 @media (prefers-reduced-motion: no-preference) {
     details.card[open] > summary .card-toggle-icon .fi-sr-angle-down {
         display: inline-block;
-        animation: card-chevron-in 300ms ease-out;
+        animation: card-chevron-in 600ms ease-out;
     }
 }
 
