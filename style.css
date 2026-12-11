@@ -366,23 +366,23 @@ details.card summary::-webkit-details-marker {
     display: none;
 }
 
-/* Triangle quand fermé -> Losange quand ouvert */
-details.card summary::after {
-    content: "▶";
+.card-toggle-icon {
     position: absolute;
     right: 0.2rem;
     top: 50%;
     transform: translateY(-50%);
-    font-size: 0.95rem;
+    font-size: 1.05rem;
+    line-height: 1;
     color: var(--text-muted);
-    transition: color 0.2s ease, transform 0.2s ease;
 }
 
-details.card[open] summary::after {
-    content: "◆";
+details.card:not([open]) > summary .fi-sr-angle-down,
+details.card[open] > summary .fi-br-plus {
+    display: none;
+}
+
+details.card[open] > summary .card-toggle-icon {
     color: var(--accent-primary);
-    font-size: 1.05rem;
-    transform: translateY(-50%) scale(1.1);
 }
 
 .card h2 {
