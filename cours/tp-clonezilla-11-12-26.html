@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Clonezilla 11.12.26 | Valentin Georges</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../theme.js"></script>
+    <style>
+        .clonezilla-capture { margin: 1.5rem 0; break-inside: avoid; }
+        .clonezilla-capture img { display: block; max-width: 100%; height: auto; margin: auto; }
+        .clonezilla-capture figcaption { margin-top: .5rem; color: var(--text-secondary); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-barre">
+            <a href="../index.html" class="btn btn-secondary">← Retour au portfolio</a>
+        </nav>
+        <header>
+            <h1>TP Clonezilla 11.12.26</h1>
+            <p>Sauvegarder et restaurer une VM Windows avec Clonezilla</p>
+            <span class="badge-header">BTS SIO SISR • Bloc 3</span>
+        </header>
+        <main class="fiche-cours">
+            <p><a class="btn btn-primary" href="../assets/tp-clonezilla-11-12-26/procedure-clonezilla.pdf" download>Télécharger la procédure en PDF</a></p>
+            <h3>Objectif</h3>
+            <p>Créer une image complète du disque Windows dans VMware Workstation, la restaurer sur une nouvelle machine virtuelle, puis vérifier que Windows démarre.</p>
+            <p>Matériel du TP : une VM source « VM Image » avec Windows et un disque système de 35 Go, une VM de destination avec un disque vide de 64 Go, un disque virtuel de sauvegarde de 70 Go et l’ISO de Clonezilla Live.</p>
+            <h2>1. Préparer les machines virtuelles</h2>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-01.png"><img src="../assets/tp-clonezilla-11-12-26/capture-01.png" alt="Capture Clonezilla 1" loading="lazy"></a>
+                <figcaption><strong>Figure 1.</strong> Dans VMware, ajouter un disque de 70 Go à « VM Image » pour y stocker la sauvegarde.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-02.png"><img src="../assets/tp-clonezilla-11-12-26/capture-02.png" alt="Capture Clonezilla 2" loading="lazy"></a>
+                <figcaption><strong>Figure 2.</strong> Sous Windows, ouvrir Gestion des disques et initialiser le nouveau disque s’il est indiqué comme non initialisé.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-03.png"><img src="../assets/tp-clonezilla-11-12-26/capture-03.png" alt="Capture Clonezilla 3" loading="lazy"></a>
+                <figcaption><strong>Figure 3.</strong> Sur l’espace non alloué, choisir « Nouveau volume simple » et formater le volume en NTFS.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-04.png"><img src="../assets/tp-clonezilla-11-12-26/capture-04.png" alt="Capture Clonezilla 4" loading="lazy"></a>
+                <figcaption><strong>Figure 4.</strong> Vérifier que le nouveau volume E: d’environ 70 Go apparaît à côté du disque système de 35 Go.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-05.png"><img src="../assets/tp-clonezilla-11-12-26/capture-05.png" alt="Capture Clonezilla 5" loading="lazy"></a>
+                <figcaption><strong>Figure 5.</strong> Dans les paramètres de la VM, affecter l’ISO Clonezilla au lecteur CD/DVD virtuel.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-06.png"><img src="../assets/tp-clonezilla-11-12-26/capture-06.png" alt="Capture Clonezilla 6" loading="lazy"></a>
+                <figcaption><strong>Figure 6.</strong> Au démarrage, choisir le lecteur SATA CD-ROM dans le menu UEFI pour lancer Clonezilla.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-07.png"><img src="../assets/tp-clonezilla-11-12-26/capture-07.png" alt="Capture Clonezilla 7" loading="lazy"></a>
+                <figcaption><strong>Figure 7.</strong> Dans le menu Clonezilla Live, sélectionner l’entrée de démarrage par défaut.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-08.png"><img src="../assets/tp-clonezilla-11-12-26/capture-08.png" alt="Capture Clonezilla 8" loading="lazy"></a>
+                <figcaption><strong>Figure 8.</strong> Après le choix de la langue et du clavier, sélectionner Start_Clonezilla pour ouvrir l’assistant.</figcaption>
+            </figure>
+            <h2>2. Créer l’image du disque Windows</h2>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-09.png"><img src="../assets/tp-clonezilla-11-12-26/capture-09.png" alt="Capture Clonezilla 9" loading="lazy"></a>
+                <figcaption><strong>Figure 9.</strong> Choisir device-image pour sauvegarder le disque Windows sous forme d’image.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-10.png"><img src="../assets/tp-clonezilla-11-12-26/capture-10.png" alt="Capture Clonezilla 10" loading="lazy"></a>
+                <figcaption><strong>Figure 10.</strong> Choisir local_dev pour utiliser le deuxième disque virtuel comme dépôt de sauvegarde.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-11.png"><img src="../assets/tp-clonezilla-11-12-26/capture-11.png" alt="Capture Clonezilla 11" loading="lazy"></a>
+                <figcaption><strong>Figure 11.</strong> Appuyer sur Ctrl+C quand les deux disques sont détectés, puis conserver les noms de périphériques Linux au menu suivant.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-12.png"><img src="../assets/tp-clonezilla-11-12-26/capture-12.png" alt="Capture Clonezilla 12" loading="lazy"></a>
+                <figcaption><strong>Figure 12.</strong> Sélectionner nvme0n2p2, la partition NTFS « Sauvegarde » de 70 Go qui correspond au volume E:.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-13.png"><img src="../assets/tp-clonezilla-11-12-26/capture-13.png" alt="Capture Clonezilla 13" loading="lazy"></a>
+                <figcaption><strong>Figure 13.</strong> Choisir no-fsck pour passer la vérification Linux avant le montage du volume NTFS.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-14.png"><img src="../assets/tp-clonezilla-11-12-26/capture-14.png" alt="Capture Clonezilla 14" loading="lazy"></a>
+                <figcaption><strong>Figure 14.</strong> Garder la racine / du volume comme dossier de dépôt et valider avec Tab, puis Done.</figcaption>
+            </figure>
+            <p>En mode Beginner, choisir savedisk, nommer l’image et sélectionner le disque Windows de 35 Go comme source. L’image obtenue dans ce TP s’appelle 2026-1211-1435-img.</p>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-15.png"><img src="../assets/tp-clonezilla-11-12-26/capture-15.png" alt="Capture Clonezilla 15" loading="lazy"></a>
+                <figcaption><strong>Figure 15.</strong> Conserver la compression -z9p pour réduire l’espace occupé par l’image.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-16.png"><img src="../assets/tp-clonezilla-11-12-26/capture-16.png" alt="Capture Clonezilla 16" loading="lazy"></a>
+                <figcaption><strong>Figure 16.</strong> Choisir -sfsck pour passer la vérification du système de fichiers NTFS de la source.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-17.png"><img src="../assets/tp-clonezilla-11-12-26/capture-17.png" alt="Capture Clonezilla 17" loading="lazy"></a>
+                <figcaption><strong>Figure 17.</strong> Choisir de vérifier l’image après l’enregistrement pour contrôler qu’elle est restaurable.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-18.png"><img src="../assets/tp-clonezilla-11-12-26/capture-18.png" alt="Capture Clonezilla 18" loading="lazy"></a>
+                <figcaption><strong>Figure 18.</strong> Choisir de ne pas copier les journaux sur une clé USB, car Clonezilla est lancé depuis un ISO virtuel.</figcaption>
+            </figure>
+            <h2>3. Restaurer l’image sur la nouvelle VM</h2>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-19.png"><img src="../assets/tp-clonezilla-11-12-26/capture-19.png" alt="Capture Clonezilla 19" loading="lazy"></a>
+                <figcaption><strong>Figure 19.</strong> Éteindre la VM source et relever le chemin de VM Image.vmdk dans les propriétés du disque de 70 Go.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-20.png"><img src="../assets/tp-clonezilla-11-12-26/capture-20.png" alt="Capture Clonezilla 20" loading="lazy"></a>
+                <figcaption><strong>Figure 20.</strong> Sur la VM vierge, choisir Ajouter &gt; Disque dur &gt; Utiliser un disque virtuel existant, puis sélectionner ce VMDK.</figcaption>
+            </figure>
+            <p>Garder le disque vide de 64 Go dans la nouvelle VM et laisser la VM source éteinte pendant que le VMDK partagé est utilisé.</p>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-21.png"><img src="../assets/tp-clonezilla-11-12-26/capture-21.png" alt="Capture Clonezilla 21" loading="lazy"></a>
+                <figcaption><strong>Figure 21.</strong> Démarrer sur l’ISO, choisir device-image puis local_dev, et vérifier que les deux disques de 64 et 70 Go sont détectés.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-22.png"><img src="../assets/tp-clonezilla-11-12-26/capture-22.png" alt="Capture Clonezilla 22" loading="lazy"></a>
+                <figcaption><strong>Figure 22.</strong> Conserver les noms Linux pour retrouver facilement nvme0n1 et nvme0n2.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-23.png"><img src="../assets/tp-clonezilla-11-12-26/capture-23.png" alt="Capture Clonezilla 23" loading="lazy"></a>
+                <figcaption><strong>Figure 23.</strong> Sélectionner la partition Sauvegarde de 70 Go comme dépôt et choisir no-fsck à l’écran suivant.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-24.png"><img src="../assets/tp-clonezilla-11-12-26/capture-24.png" alt="Capture Clonezilla 24" loading="lazy"></a>
+                <figcaption><strong>Figure 24.</strong> Valider / avec Done. La mention CZ_IMG indique que l’image est présente dans ce dossier.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-25.png"><img src="../assets/tp-clonezilla-11-12-26/capture-25.png" alt="Capture Clonezilla 25" loading="lazy"></a>
+                <figcaption><strong>Figure 25.</strong> Vérifier que /home/partimag est monté sur nvme0n2p2. La synchronisation de l’heure est facultative pour ce TP.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-26.png"><img src="../assets/tp-clonezilla-11-12-26/capture-26.png" alt="Capture Clonezilla 26" loading="lazy"></a>
+                <figcaption><strong>Figure 26.</strong> Choisir Beginner pour utiliser l’assistant avec les options par défaut.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-27.png"><img src="../assets/tp-clonezilla-11-12-26/capture-27.png" alt="Capture Clonezilla 27" loading="lazy"></a>
+                <figcaption><strong>Figure 27.</strong> Choisir restoredisk pour restaurer l’image d’un disque entier.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-28.png"><img src="../assets/tp-clonezilla-11-12-26/capture-28.png" alt="Capture Clonezilla 28" loading="lazy"></a>
+                <figcaption><strong>Figure 28.</strong> Sélectionner l’image 2026-1211-1435-img créée sur la VM source.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-29.png"><img src="../assets/tp-clonezilla-11-12-26/capture-29.png" alt="Capture Clonezilla 29" loading="lazy"></a>
+                <figcaption><strong>Figure 29.</strong> Sélectionner nvme0n1 (64 Go), le disque vide destiné à recevoir Windows.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-30.png"><img src="../assets/tp-clonezilla-11-12-26/capture-30.png" alt="Capture Clonezilla 30" loading="lazy"></a>
+                <figcaption><strong>Figure 30.</strong> Choisir -k1 pour recréer les partitions proportionnellement sur le disque cible, plus grand que le disque d’origine.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-31.png"><img src="../assets/tp-clonezilla-11-12-26/capture-31.png" alt="Capture Clonezilla 31" loading="lazy"></a>
+                <figcaption><strong>Figure 31.</strong> Choisir de vérifier l’image avant la restauration pour contrôler qu’elle est lisible avant d’écrire sur le disque.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-32.png"><img src="../assets/tp-clonezilla-11-12-26/capture-32.png" alt="Capture Clonezilla 32" loading="lazy"></a>
+                <figcaption><strong>Figure 32.</strong> Choisir de ne pas copier les journaux sur une clé USB.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-33.png"><img src="../assets/tp-clonezilla-11-12-26/capture-33.png" alt="Capture Clonezilla 33" loading="lazy"></a>
+                <figcaption><strong>Figure 33.</strong> Garder -p choose pour pouvoir lire le résultat et choisir l’arrêt à la fin.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-34.png"><img src="../assets/tp-clonezilla-11-12-26/capture-34.png" alt="Capture Clonezilla 34" loading="lazy"></a>
+                <figcaption><strong>Figure 34.</strong> Avant les deux confirmations, vérifier que la cible est nvme0n1 (64 Go). Répondre y pour lancer l’écriture qui efface cette cible.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-35.png"><img src="../assets/tp-clonezilla-11-12-26/capture-35.png" alt="Capture Clonezilla 35" loading="lazy"></a>
+                <figcaption><strong>Figure 35.</strong> Attendre la fin de la restauration de toutes les partitions. Cette barre concerne la partition Windows en cours d’écriture.</figcaption>
+            </figure>
+            <h2>4. Vérifier le résultat</h2>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-36.png"><img src="../assets/tp-clonezilla-11-12-26/capture-36.png" alt="Capture Clonezilla 36" loading="lazy"></a>
+                <figcaption><strong>Figure 36.</strong> Vérifier que Clonezilla affiche Finished! et a ajouté une entrée Windows Boot Manager.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-37.png"><img src="../assets/tp-clonezilla-11-12-26/capture-37.png" alt="Capture Clonezilla 37" loading="lazy"></a>
+                <figcaption><strong>Figure 37.</strong> Choisir poweroff pour arrêter la VM avant de retirer le support de démarrage.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-38.png"><img src="../assets/tp-clonezilla-11-12-26/capture-38.png" alt="Capture Clonezilla 38" loading="lazy"></a>
+                <figcaption><strong>Figure 38.</strong> Quand Clonezilla demande de retirer le support, déconnecter le CD/DVD virtuel et appuyer sur Entrée.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-39.png"><img src="../assets/tp-clonezilla-11-12-26/capture-39.png" alt="Capture Clonezilla 39" loading="lazy"></a>
+                <figcaption><strong>Figure 39.</strong> Si VMware propose de reconnecter le lecteur au démarrage, répondre Non pour poursuivre depuis le disque restauré.</figcaption>
+            </figure>
+            <p>Résultat du TP : après la déconnexion de l’ISO, la nouvelle VM a démarré directement sous Windows depuis son disque virtuel de 64 Go.</p>
+            <h3>Dépannage</h3>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-40.png"><img src="../assets/tp-clonezilla-11-12-26/capture-40.png" alt="Capture Clonezilla 40" loading="lazy"></a>
+                <figcaption><strong>Figure 40.</strong> Si /home/partimag est en lecture seule, vérifier que le dépôt sélectionné est la partition NTFS de 70 Go. Si elle est bien sélectionnée, consulter le journal /var/log/clonezilla/clonezilla.log.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-41.png"><img src="../assets/tp-clonezilla-11-12-26/capture-41.png" alt="Capture Clonezilla 41" loading="lazy"></a>
+                <figcaption><strong>Figure 41.</strong> Si Clonezilla affiche savedisk pendant la restauration, annuler, vérifier que le dépôt contient l’image, puis reprendre avec restoredisk.</figcaption>
+            </figure>
+            <figure class="clonezilla-capture">
+                <a href="../assets/tp-clonezilla-11-12-26/capture-42.png"><img src="../assets/tp-clonezilla-11-12-26/capture-42.png" alt="Capture Clonezilla 42" loading="lazy"></a>
+                <figcaption><strong>Figure 42.</strong> Après l’annulation, choisir rerun1 pour relancer l’assistant sans redémarrer la VM.</figcaption>
+            </figure>
+        </main>
+    </div>
+</body>
+</html>
