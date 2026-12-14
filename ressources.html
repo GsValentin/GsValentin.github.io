@@ -26,6 +26,58 @@
 
         <main id="cmdList">
 
+            <!-- FAVORIS HELPDESK -->
+            <h2 class="categorie-titre">⭐ Favoris Helpdesk</h2>
+            <p class="commande-desc">Les 6 raccourcis à retenir pour les diagnostics et interventions les plus fréquents.</p>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>ncpa.cpl</code> <span aria-label="Favori">⭐</span>
+                    <p class="commande-desc">Ouvre directement les connexions réseau (cartes Ethernet, Wi-Fi, configuration IPv4).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'ncpa.cpl')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>devmgmt.msc</code> <span aria-label="Favori">⭐</span>
+                    <p class="commande-desc">Ouvre le Gestionnaire de périphériques pour vérifier les pilotes et les périphériques en erreur.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'devmgmt.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>services.msc</code> <span aria-label="Favori">⭐</span>
+                    <p class="commande-desc">Permet de vérifier, démarrer ou arrêter les services Windows.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'services.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>eventvwr.msc</code> <span aria-label="Favori">⭐</span>
+                    <p class="commande-desc">Ouvre l’Observateur d’événements pour rechercher la cause d’un plantage ou d’une erreur.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'eventvwr.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>taskmgr</code> <span aria-label="Favori">⭐</span>
+                    <p class="commande-desc">Ouvre le Gestionnaire des tâches : processus, démarrage et performances.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'taskmgr')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>sysdm.cpl</code> <span aria-label="Favori">⭐</span>
+                    <p class="commande-desc">Ouvre les propriétés système : nom du PC, domaine, variables et performances.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'sysdm.cpl')">Copier</button>
+            </div>
+
             <!-- CATÉGORIE 1 : RACCOURCIS WINDOWS (WIN + R) -->
             <h2 class="categorie-titre">Raccourcis Console Windows (Win + R)</h2>
 
@@ -44,6 +96,175 @@
                 </div>
                 <button class="btn-copier" onclick="copyCmd(this, 'netplwiz')">Copier</button>
             </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>devmgmt.msc</code>
+                    <p class="commande-desc">Ouvre le Gestionnaire de périphériques pour vérifier les pilotes et les périphériques en erreur.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'devmgmt.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>diskmgmt.msc</code>
+                    <p class="commande-desc">Ouvre la Gestion des disques et partitions.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'diskmgmt.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>services.msc</code>
+                    <p class="commande-desc">Permet de vérifier, démarrer ou arrêter les services Windows.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'services.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>eventvwr.msc</code>
+                    <p class="commande-desc">Ouvre l’Observateur d’événements pour rechercher la cause d’un plantage ou d’une erreur.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'eventvwr.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>compmgmt.msc</code>
+                    <p class="commande-desc">Ouvre la Gestion de l’ordinateur : utilisateurs locaux, disques et événements.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'compmgmt.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>gpedit.msc</code>
+                    <p class="commande-desc">Ouvre les stratégies de groupe locales (Windows Pro et Entreprise).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'gpedit.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>lusrmgr.msc</code>
+                    <p class="commande-desc">Ouvre les utilisateurs et groupes locaux (Windows Pro et Entreprise).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'lusrmgr.msc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>msconfig</code>
+                    <p class="commande-desc">Ouvre les options de démarrage et les services lancés avec Windows.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'msconfig')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>taskmgr</code>
+                    <p class="commande-desc">Ouvre le Gestionnaire des tâches : processus, démarrage et performances.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'taskmgr')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>control</code>
+                    <p class="commande-desc">Ouvre le Panneau de configuration classique.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'control')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>appwiz.cpl</code>
+                    <p class="commande-desc">Ouvre la page pour désinstaller ou modifier les logiciels.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'appwiz.cpl')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>sysdm.cpl</code>
+                    <p class="commande-desc">Ouvre les propriétés système : nom du PC, domaine, variables et performances.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'sysdm.cpl')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>powercfg.cpl</code>
+                    <p class="commande-desc">Ouvre les paramètres d’alimentation.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'powercfg.cpl')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>firewall.cpl</code>
+                    <p class="commande-desc">Ouvre les paramètres du pare-feu Windows.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'firewall.cpl')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>mrt</code>
+                    <p class="commande-desc">Lance l’outil Microsoft de suppression de logiciels malveillants.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'mrt')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>cmd</code>
+                    <p class="commande-desc">Ouvre l’Invite de commandes.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'cmd')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>powershell</code>
+                    <p class="commande-desc">Ouvre la console PowerShell.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'powershell')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>mstsc</code>
+                    <p class="commande-desc">Ouvre le client Bureau à distance (RDP).</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'mstsc')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>cleanmgr</code>
+                    <p class="commande-desc">Lance le Nettoyage de disque.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'cleanmgr')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>%temp%</code>
+                    <p class="commande-desc">Ouvre les fichiers temporaires de ton utilisateur.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, '%temp%')">Copier</button>
+            </div>
+
+            <div class="commande-ligne">
+                <div class="commande-info">
+                    <code>shell:startup</code>
+                    <p class="commande-desc">Ouvre le dossier des logiciels lancés à l’ouverture de session.</p>
+                </div>
+                <button class="btn-copier" onclick="copyCmd(this, 'shell:startup')">Copier</button>
+            </div>
+
 
             <!-- CATÉGORIE 2 : RÉSEAU & DIAGNOSTIC WINDOWS -->
             <h2 class="categorie-titre">Réseau &amp; Diagnostic Windows (CMD / PowerShell)</h2>
