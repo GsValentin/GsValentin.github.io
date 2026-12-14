@@ -3,152 +3,73 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      TP Découverte Kali Linux (macchanger & Nmap/Zenmap) | Valentin Georges
-    </title>
-    <link rel="stylesheet" href="../style.css" />
-    <script src="../theme.js"></script>
-
-  </head>
-  <body>
-    <div class="container">
-      <nav class="nav-barre">
-        <a href="../index.html" class="btn btn-secondary"
-          >← Retour au Portfolio</a
-        >
-      </nav>
-
-      <header>
-        <h1>Découverte de Kali Linux : Reconnaissance & Usurpation MAC</h1>
-        <p>
-          Manipulation de macchanger et Zenmap/Nmap en environnement isolé,
-          analyse des risques et contre-mesures
-        </p>
-        <span class="badge-header"
-          >BTS SIO SISR • Bloc 3 • Cybersécurité Offensive & Défensive</span
-        >
-      </header>
-
-      <main class="fiche-cours">
-        <div class="encadre">
-          <strong>Cadre légal (Art. 323-1 du Code pénal) :</strong> Les outils
-          de test d'intrusion intégrés à Kali Linux ne doivent être utilisés que
-          sur un périmètre isolé (machines virtuelles de TP) ou sur des cibles
-          explicitement autorisées comme <code>scanme.nmap.org</code>.
-        </div>
-
-        <h2>1. Usurpation d'adresse MAC avec macchanger</h2>
-        <p>
-          Situé dans la catégorie
-          <em>Information Gathering / Sniffing & Spoofing</em> de Kali Linux,
-          l'utilitaire <code>macchanger</code> permet de modifier temporairement
-          l'adresse physique (MAC) d'une carte réseau au niveau du système
-          d'exploitation.
-        </p>
-        <pre><code># 1. Désactiver l'interface réseau
-sudo ip link set eth0 down
-
-# 2. Attribuer une adresse MAC aléatoire (ou -m XX:XX:XX:XX:XX:XX pour une MAC ciblée)
-sudo macchanger -r eth0
-
-# 3. Réactiver l'interface réseau
-sudo ip link set eth0 up</code></pre>
-
-        <ul>
-          <li>
-            <strong>Dangers :</strong> Contournement d'un filtrage par adresse
-            MAC (Wi-Fi ou switch), usurpation d'identité sur le réseau local,
-            saturation de la table CAM d'un commutateur (MAC Flooding) ou
-            épuisement d'un serveur DHCP.
-          </li>
-          <li>
-            <strong>Contre-mesures :</strong> Activer le
-            <strong>Port Security</strong> sur les commutateurs Cisco (<code
-              >switchport port-security</code
-            >), déployer l'authentification réseau
-            <strong>802.1X</strong> (RADIUS) et activer le
-            <strong>DHCP Snooping</strong>.
-          </li>
-        </ul>
-
-        <h2>2. Cartographie réseau avec Zenmap (zenmap-kbx / Nmap)</h2>
-        <p>
-          L'application <code>zenmap-kbx</code> lance
-          <strong>Zenmap</strong> (l'interface graphique de
-          <strong>Nmap</strong>) dans un environnement conteneurisé Kaboxer.
-          Elle permet d'automatiser la phase de
-          <strong>reconnaissance active</strong> sur un réseau :
-        </p>
-
-        <table>
-          <thead>
-            <tr>
-              <th>Fonctionnalité Nmap / Zenmap</th>
-              <th>Option CLI</th>
-              <th>Information révélée</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Découverte d'hôtes</strong></td>
-              <td><code>nmap -sn 192.168.1.0/24</code></td>
-              <td>
-                Liste les machines allumées qui répondent sur le sous-réseau.
-              </td>
-            </tr>
-            <tr>
-              <td><strong>Scan furtif TCP SYN</strong></td>
-              <td><code>sudo nmap -sS &lt;IP&gt;</code></td>
-              <td>
-                Identifie les ports TCP ouverts, fermés ou filtrés sans terminer
-                la poignée de main TCP.
-              </td>
-            </tr>
-            <tr>
-              <td><strong>Détection de versions & OS</strong></td>
-              <td><code>sudo nmap -sV -O &lt;IP&gt;</code></td>
-              <td>
-                Détermine les logiciels exacts en écoute et le système
-                d'exploitation cible.
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <ul>
-          <li>
-            <strong>Dangers :</strong> Permet à un attaquant d'identifier la
-            surface d'attaque (ports ouverts, services obsolètes ou non
-            chiffrés) avant de rechercher des failles exploitables.
-          </li>
-          <li>
-            <strong>Contre-mesures :</strong> Fermer tous les ports inutiles via
-            un <strong>pare-feu</strong> (Windows Defender Firewall,
-            <code>ufw</code>/<code>nftables</code>), segmenter le réseau en
-            <strong>VLANs filtrés par ACL</strong> et déployer une sonde
-            <strong>IDS/IPS</strong> (Suricata, Fail2Ban).
-          </li>
-        </ul>
-
-        <h2>3. Compte-rendu complet du TP (PDF)</h2>
-        <p>
-          Consulte directement le rendu complet avec captures d'écran ci-dessous
-          ou
-          <a href="../docs/tp5-decouverte-kali.pdf" target="_blank"
-            >ouvre le PDF dans un nouvel onglet</a
-          >
-          :
-        </p>
-        <iframe
-          src="../docs/tp5-decouverte-kali.pdf"
-          class="pdf-cadre"
-          title="TP Découverte Kali Linux"
-        ></iframe>
-      </main>
-
-      <footer>
-        <p>© 2026 Valentin Georges — Fiches de cours BTS SIO SISR</p>
-      </footer>
-    </div>
-  </body>
-</html>
+    <title>TP 5 — Découverte de Kali Linux | Valentin Georges</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../theme.js"></script>
+</head><body><div class="container">
+<nav class="nav-barre"><a class="btn btn-secondary" href="../index.html">← Retour au portfolio</a></nav>
+<header><h1>TP 5 — Découverte de Kali Linux</h1><p>Diagnostic réseau et filtrage sous VMware · 14 décembre 2026</p><span class="badge-header">BTS SIO SISR • Atelier Professionnel</span></header>
+<main class="fiche-cours">
+<h2>Pourquoi un service en écoute peut-il sembler inaccessible ?</h2>
+<p>Dans ce laboratoire isolé, je compare ce que montrent Kali Linux, Debian et Windows 11 pour distinguer un problème de liaison, une écoute locale et un blocage du pare-feu.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>VM</th><th>Interface LAN</th><th>IPv4 /24</th></tr></thead><tbody><tr><td>Kali</td><td>eth0</td><td>192.168.100.10</td></tr><tr><td>Windows 11</td><td>Ethernet0</td><td>192.168.100.20</td></tr><tr><td>Debian</td><td>ens33</td><td>192.168.100.30</td></tr></tbody></table></div>
+<h2>1. Préparer le LAN VMware</h2>
+<p>Les trois VM partagent le segment TP-KALI. Sur 192.168.100.0/24, les adresses .1 à .254 sont attribuables. Les échanges locaux fonctionnent sans passerelle avec des IPv4 statiques.</p>
+<h2>2. Relever les interfaces Linux</h2>
+<p>Kali possède une IPv6 locale en fe80:: mais aucune IPv4 sur eth0. Debian a gardé 10.0.0.1/24 après le clonage. Le segment VMware ne fournit pas de DHCP.</p>
+<pre><code>ip -br a
+ip -br link</code></pre>
+<h2>3. Corriger les adresses</h2>
+<p>Sur Kali, dev désigne l’interface. La faute de frappe « de » empêchait la configuration. Sur Debian, l’ancienne adresse a été remplacée par celle du tableau. Ces réglages sont temporaires.</p>
+<pre><code>sudo ip addr add 192.168.100.10/24 dev eth0</code></pre>
+<h2>4. Vérifier la liaison avec Debian</h2>
+<p>L’option -c attend un nombre de requêtes. Après le test, la table de voisinage permet de vérifier quelle adresse MAC est associée à l’IPv4 locale de Debian.</p>
+<pre><code>ping -c 4 192.168.100.30
+ip neigh</code></pre>
+<h2>5. Dépanner la carte Windows</h2>
+<p>Windows indique « Média déconnecté » malgré une carte activée. Dans VMware, les cases « Connecté » et « Se connecter lors de la mise sous tension » étaient décochées. Les activer rétablit la liaison au segment TP-KALI.</p>
+<h2>6. Tester les deux sens</h2>
+<p>Après attribution de l’IPv4 statique à Windows, les résultats diffèrent selon la machine qui lance le ping. Il faut relever le sens du test pour comprendre le filtrage.</p>
+<pre><code>ipconfig /all
+ping 192.168.100.10</code></pre>
+<h2>7. Comprendre le pare-feu Windows</h2>
+<p>Depuis Kali, Windows apparaît comme voisin REACHABLE mais le ping échoue. ARP fonctionne. Une règle entrante limitée aux requêtes ICMPv4 du sous-réseau du TP a rétabli le ping tout en conservant le filtrage TCP.</p>
+<h2>8. Identifier MACChanger</h2>
+<p>La documentation distingue la MAC permanente de la MAC courante, celle que le système utilise sur le réseau local.</p>
+<pre><code>man macchanger</code></pre>
+<h2>9. Interpréter la perte de paquets</h2>
+<p>Après le changement de MAC, Kali conserve son IPv4. Debian perd 8 réponses sur 15 avant le retour de la communication. Une ancienne association ARP pourrait expliquer cette interruption. Il faudrait une capture de trames pour le confirmer.</p>
+<h2>10. Évaluer le filtrage MAC</h2>
+<p>Une MAC peut changer. Pour contrôler les accès, 802.1X permet d’authentifier les équipements ou utilisateurs. La sécurité des ports du commutateur peut aussi limiter le nombre de MAC apprises.</p>
+<h2>11. Lire les résultats de Zenmap</h2>
+<p>Zenmap présente les résultats de Nmap. Pour les interpréter, il faut préciser depuis quelle machine on observe le réseau et comparer avec les services locaux.</p>
+<h2>12. Comparer les observations sur Debian</h2>
+<p>Les 1 000 ports TCP testés sont fermés en 0,26 s. Pourtant, CUPS écoute sur 127.0.0.1 et ::1 au port 631. Ces deux adresses de boucle locale réservent l’accès à Debian.</p>
+<pre><code>ss -tulnp</code></pre>
+<h2>13. Observer le service HTTP</h2>
+<p>Le serveur Python temporaire écoute sur l’interface du LAN au port 8080. Le libellé http-proxy suggéré par le numéro de port ne suffit pas à identifier le logiciel.</p>
+<h2>14. Confirmer la réponse HTTP</h2>
+<p>Le serveur répond HTTP 200 et annonce Python 3.13.5. Cet en-tête est déclaratif. Le relevé du LAN retrouve les trois VM attendues.</p>
+<pre><code>curl -I http://192.168.100.30:8080</code></pre>
+<h2>15. Comparer Windows et Debian</h2>
+<p>Sur Windows, les 1 000 ports TCP testés apparaissent filtrés en 21,26 s. L’absence de réponse prolonge le test. En local, plusieurs services écoutent pourtant, dont SMB sur le port 445.</p>
+<pre><code>netstat -ano | findstr LISTENING</code></pre>
+<h2>16. Relier les processus au profil réseau</h2>
+<p>Windows applique le profil Public. Le PID 4 correspond à System. Le PID 7616 correspond à svchost.exe, mais le service hébergé reste à confirmer. Les PID peuvent changer après redémarrage.</p>
+<pre><code>Get-NetConnectionProfile
+tasklist /svc</code></pre>
+<h2>17. Journaliser les blocages</h2>
+<p>Le pare-feu Windows bloque par défaut les connexions entrantes sans règle applicable. La journalisation des paquets rejetés permet de vérifier si une tentative a atteint la machine.</p>
+<h2>18. Vérifier les événements</h2>
+<p>Les lignes DROP TCP du journal Windows correspondent aux échanges de Kali vers les ports 135, 139 et 445. En rapprochant heure, adresses et ports, on peut attribuer ces rejets au pare-feu Windows.</p>
+<pre><code>Get-Content "$env:SystemRoot\System32\LogFiles\Firewall\pfirewall.log" -Tail 20</code></pre>
+<h2>19. Ajouter une interface NAT</h2>
+<p>Kali conserve eth0 sur TP-KALI. Sa seconde carte eth1 reçoit 192.168.201.134/24 via le NAT VMware. Windows et Debian restent sans passerelle.</p>
+<h2>20. Contrôler le routage et le DNS</h2>
+<p>La route par défaut passe par 192.168.201.2 sur eth1. Le transfert IPv4 vaut 0. Quatre réponses de 1.1.1.1 confirment la connectivité IPv4. La résolution du nom du serveur de démonstration vérifie séparément le DNS.</p>
+<pre><code>ip route
+sysctl net.ipv4.ip_forward</code></pre>
+<h2>21. Interpréter le résultat externe</h2>
+<p>Le serveur de démonstration autorisé apparaît joignable, avec 1 000 ports filtrés. Ce résultat seul ne permet pas de localiser le filtre. Pour joindre un autre réseau, Kali adresse la trame à sa passerelle. ARP reste limité au lien local.</p>
+<div class="encadre"><strong>À retenir</strong><p>Un port ouvert accepte une connexion. Un port fermé répond sans service disponible. Un port filtré laisse son état incertain. Pour établir la cause, comparer l’adresse d’écoute, le résultat distant et les journaux du pare-feu.</p></div>
+</main><footer>Valentin Georges · BTS SIO SISR · MEWO</footer></div></body></html>
